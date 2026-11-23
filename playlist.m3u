@@ -1,1163 +1,300 @@
 #EXTM3U
-#EXTINF:-1,CCTV-4 America
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226725/1.m3u8
-#EXTINF:-1,CCTV-4 America
-http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,CCTV-4 America
-http://n2.192372.xyz:8888/rtp/239.3.1.214:4220
-#EXTINF:-1,CCTV-4 America
-http://n2.192372.xyz:8888/rtp/239.3.1.105:8092
-#EXTINF:-1,CCTV-4 America
-http://n2.192372.xyz:8888/rtp/239.3.1.213:4220
-#EXTINF:-1,CCTV-4 America
-http://bit.famcloud.top:9878/rtp/239.3.1.105:8092
-#EXTINF:-1,CCTV-4 America
-http://hbhyjq.ufyct.com:1088/hls/12/index.m3u8
-#EXTINF:-1,CCTV-4 America
-http://125.33.209.235:5588/rtp/239.3.1.213:4220
-#EXTINF:-1,CCTV-4 America
-hybrid-webview://https://tv.cctv.com/live/cctv4/
-#EXTINF:-1,CCTV1
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226737/1.m3u8
-#EXTINF:-1,CCTV1
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226667/1.m3u8
-#EXTINF:-1,CCTV1
-http://n2.192372.xyz:8888/rtp/239.3.1.129:8008
-#EXTINF:-1,CCTV1
-http://bit.famcloud.top:9878/rtp/239.3.1.129:8008
-#EXTINF:-1,CCTV1
+# score=90.67 ip=v4 grade=A ms=66 measured=1
+#EXTINF:-1 tvg-id="CCTV1" group-title="央视",CCTV1
 http://113.57.140.161:10081/newlive/live/hls/1/live.m3u8
-#EXTINF:-1,CCTV1
-http://c.qrjcwy.eu.org:8099/udp/232.0.0.27:8808
-#EXTINF:-1,CCTV1
-http://line1.huase.ltd:8888/rtp/239.77.0.129:5146
-#EXTINF:-1,CCTV1
-http://line1.huase.ltd:8888/rtp/239.77.0.119:5146
-#EXTINF:-1,CCTV1
+# score=79.57 ip=v4 grade=A ms=85 measured=1
+#EXTINF:-1 tvg-id="CCTV1" group-title="央视",CCTV1
 http://14.127.213.91:4022/udp/239.77.0.86:5146
-#EXTINF:-1,CCTV1
-hybrid-webview://https://tv.cctv.com/live/cctv1/
-#EXTINF:-1,CCTV1
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001859
-#EXTINF:-1,CCTV10
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226708/1.m3u8
-#EXTINF:-1,CCTV10
-http://n2.192372.xyz:8888/rtp/239.3.1.63:8116
-#EXTINF:-1,CCTV10
-http://family-ph.vividnian.com:8188/udp/233.50.201.10:5140
-#EXTINF:-1,CCTV10
-http://153.0.171.163:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV10
-http://113.57.140.161:10081/newlive/live/hls/11/live.m3u8
-#EXTINF:-1,CCTV10
-http://120.198.86.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV10
-http://183.222.15.202:4321/rtp/239.11.0.112:5140
-#EXTINF:-1,CCTV10
-http://14.127.213.91:4022/udp/239.77.1.113:5146
-#EXTINF:-1,CCTV10
-hybrid-webview://https://tv.cctv.com/live/cctv10/
-#EXTINF:-1,CCTV10
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001805
-#EXTINF:-1,CCTV11
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226714/1.m3u8
-#EXTINF:-1,CCTV11
-http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,CCTV11
-http://n2.192372.xyz:8888/rtp/239.3.1.152:8120
-#EXTINF:-1,CCTV11
-http://113.57.140.161:10081/newlive/live/hls/12/live.m3u8
-#EXTINF:-1,CCTV11
-http://family-ph.vividnian.com:8188/udp/233.50.201.11:5140
-#EXTINF:-1,CCTV11
-http://zjhuct.icu:8889/udp/233.50.201.11:5140
-#EXTINF:-1,CCTV11
-http://120.198.86.186:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV11
-hybrid-webview://https://tv.cctv.com/live/cctv11/
-#EXTINF:-1,CCTV11
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001806
-#EXTINF:-1,CCTV12 (CAVS)
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226748/1.m3u8
-#EXTINF:-1,CCTV12 (CAVS)
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226723/1.m3u8
-#EXTINF:-1,CCTV12 (CAVS)
-http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,CCTV12 (CAVS)
-http://n2.192372.xyz:8888/rtp/239.3.1.64:8124
-#EXTINF:-1,CCTV12 (CAVS)
-http://family-ph.vividnian.com:8188/udp/233.50.200.21:5140
-#EXTINF:-1,CCTV12 (CAVS)
-http://family-ph.vividnian.com:8188/udp/233.50.201.12:5140
-#EXTINF:-1,CCTV12 (CAVS)
-http://family-ph.vividnian.com:8188/udp/233.50.201.123:5140
-#EXTINF:-1,CCTV12 (CAVS)
-http://14.127.213.91:4022/udp/239.77.1.109:5146
-#EXTINF:-1,CCTV12 (CAVS)
-http://c.qrjcwy.eu.org:8099/udp/232.0.0.136:9152
-#EXTINF:-1,CCTV12 (CAVS)
-http://101.wifi98.com:9001/rtp/232.0.0.139:1234
-#EXTINF:-1,CCTV12 (CAVS)
-http://120.237.39.10:9901/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1,CCTV12 (CAVS)
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001807
-#EXTINF:-1,CCTV13
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226717/1.m3u8
-#EXTINF:-1,CCTV13
-http://n2.192372.xyz:8888/rtp/239.3.1.124:8128
-#EXTINF:-1,CCTV13
-http://113.57.140.161:10081/newlive/live/hls/14/live.m3u8
-#EXTINF:-1,CCTV13
-http://family-ph.vividnian.com:8188/udp/233.50.201.13:5140
-#EXTINF:-1,CCTV13
-http://family-ph.vividnian.com:8188/udp/233.50.200.111:5140
-#EXTINF:-1,CCTV13
-http://family-ph.vividnian.com:8188/udp/233.50.200.97:5140
-#EXTINF:-1,CCTV13
-http://153.0.171.163:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV13
-http://woc.iiiya.cn:18888/rtp/239.61.2.23:8132
-#EXTINF:-1,CCTV13
-http://120.238.84.45:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV13
-http://121.10.7.16:4000/udp/239.253.43.196:5146
-#EXTINF:-1,CCTV13
-http://121.10.7.16:4000/udp/239.77.0.188:5146
-#EXTINF:-1,CCTV13
-http://14.127.213.91:4022/udp/239.253.43.196:5146
-#EXTINF:-1,CCTV13
-http://jyb7928.host:8066/udp/239.1.1.20:8020
-#EXTINF:-1,CCTV14
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226663/1.m3u8
-#EXTINF:-1,CCTV14
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226645/1.m3u8
-#EXTINF:-1,CCTV14
-http://family-ph.vividnian.com:8188/udp/233.50.201.14:5140
-#EXTINF:-1,CCTV14
-http://family-ph.vividnian.com:8188/udp/233.50.200.20:5140
-#EXTINF:-1,CCTV14
-http://family-ph.vividnian.com:8188/udp/233.50.200.103:5140
-#EXTINF:-1,CCTV14
-http://n2.192372.xyz:8888/rtp/239.3.1.65:8132
-#EXTINF:-1,CCTV14
-http://120.238.84.45:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV14
-http://zjhuct.icu:8889/udp/233.50.201.14:5140
-#EXTINF:-1,CCTV14
-http://e1.woc.iiiya.cn:18888/rtp/239.61.2.178:9056
-#EXTINF:-1,CCTV14
-http://jyb7928.host:8066/udp/239.1.1.21:8021
-#EXTINF:-1,CCTV14
-http://woc.iiiya.cn:18888/rtp/239.61.2.178:9056
-#EXTINF:-1,CCTV14
-hybrid-webview://https://tv.cctv.com/live/cctvchild/
-#EXTINF:-1,CCTV14
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001809
-#EXTINF:-1,CCTV15
-http://family-ph.vividnian.com:8188/udp/233.50.201.15:5140
-#EXTINF:-1,CCTV15
-http://n2.192372.xyz:8888/rtp/239.3.1.153:8136
-#EXTINF:-1,CCTV15
-http://120.238.84.45:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV15
-http://zjhuct.icu:8889/udp/233.50.201.15:5140
-#EXTINF:-1,CCTV15
-http://woc.iiiya.cn:18888/rtp/239.61.2.25:8144
-#EXTINF:-1,CCTV15
-http://119.39.9.8:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,CCTV15
-hybrid-webview://https://tv.cctv.com/live/cctv15/
-#EXTINF:-1,CCTV15
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001815
-#EXTINF:-1,CCTV16
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226825/1.m3u8
-#EXTINF:-1,CCTV16
-http://family-ph.vividnian.com:8188/udp/233.50.201.63:5140
-#EXTINF:-1,CCTV16
-http://family-ph.vividnian.com:8188/udp/233.50.201.192:5140
-#EXTINF:-1,CCTV16
-http://family-ph.vividnian.com:8188/udp/233.50.200.112:5140
-#EXTINF:-1,CCTV16
-http://n2.192372.xyz:8888/rtp/239.3.1.184:8001
-#EXTINF:-1,CCTV16
-http://jyb7928.host:8066/udp/239.1.1.122:8122
-#EXTINF:-1,CCTV16
-http://183.129.255.66:8480/hls/17/index.m3u8
-#EXTINF:-1,CCTV16
-hybrid-webview://https://tv.cctv.com/live/cctv16/
-#EXTINF:-1,CCTV16
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600098637
-#EXTINF:-1,CCTV17
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226727/1.m3u8
-#EXTINF:-1,CCTV17
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226660/1.m3u8
-#EXTINF:-1,CCTV17
-http://family-ph.vividnian.com:8188/udp/233.50.201.35:5140
-#EXTINF:-1,CCTV17
-http://family-ph.vividnian.com:8188/udp/233.50.200.113:5140
-#EXTINF:-1,CCTV17
-http://n2.192372.xyz:8888/rtp/239.3.1.151:8144
-#EXTINF:-1,CCTV17
-http://zjhuct.icu:8889/udp/233.50.200.113:5140
-#EXTINF:-1,CCTV17
-http://woc.iiiya.cn:18888/rtp/239.61.3.9:9572
-#EXTINF:-1,CCTV17
-http://e1.woc.iiiya.cn:18888/rtp/239.61.3.9:9572
-#EXTINF:-1,CCTV17
-http://line1.huase.ltd:8888/rtp/239.77.1.121:5146
-#EXTINF:-1,CCTV17
-http://line1.huase.ltd:8888/rtp/239.77.0.198:5146
-#EXTINF:-1,CCTV17
-http://61.49.164.102:1314/rtp/239.3.1.151:8144
-#EXTINF:-1,CCTV17
-http://60.30.67.44:8834/udp/225.1.2.52:5002
-#EXTINF:-1,CCTV17
-hybrid-webview://https://tv.cctv.com/live/cctv17/
-#EXTINF:-1,CCTV2
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226739/1.m3u8
-#EXTINF:-1,CCTV2
-http://family-ph.vividnian.com:8188/udp/233.50.200.100:5140
-#EXTINF:-1,CCTV2
-http://family-ph.vividnian.com:8188/udp/233.50.201.119:5140
-#EXTINF:-1,CCTV2
-http://family-ph.vividnian.com:8188/udp/233.50.200.25:5140
-#EXTINF:-1,CCTV2
-http://n2.192372.xyz:8888/rtp/239.3.1.60:8084
-#EXTINF:-1,CCTV2
-http://zjhuct.icu:8889/udp/233.50.200.100:5140
-#EXTINF:-1,CCTV2
-http://woc.iiiya.cn:18888/rtp/239.61.2.174:9032
-#EXTINF:-1,CCTV2
-http://e1.woc.iiiya.cn:18888/rtp/239.61.2.174:9032
-#EXTINF:-1,CCTV2
-http://120.237.39.10:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1,CCTV2
+# score=78.55 ip=dns4 grade=A ms=167 measured=1
+#EXTINF:-1 tvg-id="CCTV1" group-title="央视",CCTV1
+http://n2.192372.xyz:8888/rtp/239.3.1.129:8008
+# score=86.53 ip=v4 grade=A ms=214 measured=1
+#EXTINF:-1 tvg-id="CCTV2" group-title="央视",CCTV2
 http://119.39.9.8:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,CCTV2
+# score=81.37 ip=dns4 grade=A ms=170 measured=1
+#EXTINF:-1 tvg-id="CCTV2" group-title="央视",CCTV2
 https://play.kankanlive.com/live/1698234898628961.m3u8
-#EXTINF:-1,CCTV2
-http://36.136.38.87:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV2
-http://222.223.41.27:8888/hls/2/index.m3u8
-#EXTINF:-1,CCTV2
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001800
-#EXTINF:-1,CCTV3
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226720/1.m3u8
-#EXTINF:-1,CCTV3
-http://family-ph.vividnian.com:8188/udp/233.50.200.107:5140
-#EXTINF:-1,CCTV3
-http://family-ph.vividnian.com:8188/udp/233.50.201.196:5140
-#EXTINF:-1,CCTV3
-http://n2.192372.xyz:8888/rtp/239.3.1.172:8001
-#EXTINF:-1,CCTV3
-http://zjhuct.icu:8889/udp/233.50.200.107:5140
-#EXTINF:-1,CCTV3
-http://zjhuct.icu:8889/udp/233.50.201.196:5140
-#EXTINF:-1,CCTV3
-http://119.39.9.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,CCTV3
+# score=80.22 ip=dns4 grade=A ms=137 measured=1
+#EXTINF:-1 tvg-id="CCTV2" group-title="央视",CCTV2
+http://family-ph.vividnian.com:8188/udp/233.50.201.119:5140
+# score=89.87 ip=v4 grade=A ms=221 measured=1
+#EXTINF:-1 tvg-id="CCTV3" group-title="央视",CCTV3
 http://112.27.5.218:9901/tsfile/live/faacts/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV3
-http://120.40.39.246:352/newlive/live/hls/3/live.m3u8
-#EXTINF:-1,CCTV3
-hybrid-webview://https://tv.cctv.com/live/cctv3/
-#EXTINF:-1,CCTV5
+# score=81.84 ip=v4 grade=A ms=573 measured=1
+#EXTINF:-1 tvg-id="CCTV3" group-title="央视",CCTV3
+http://119.39.9.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
+# score=80.24 ip=dns4 grade=A ms=136 measured=1
+#EXTINF:-1 tvg-id="CCTV3" group-title="央视",CCTV3
+http://family-ph.vividnian.com:8188/udp/233.50.200.107:5140
+# score=86.89 ip=v4 grade=A ms=88 measured=1
+#EXTINF:-1 tvg-id="CCTV-4 America" group-title="央视",CCTV-4 America
+http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0
+# score=77.89 ip=dns4 grade=A ms=198 measured=1
+#EXTINF:-1 tvg-id="CCTV-4 America" group-title="央视",CCTV-4 America
+http://n2.192372.xyz:8888/rtp/239.3.1.214:4220
+# score=77.69 ip=dns4 grade=A ms=196 measured=1
+#EXTINF:-1 tvg-id="CCTV-4 America" group-title="央视",CCTV-4 America
+http://bit.famcloud.top:9878/rtp/239.3.1.105:8092
+# score=80.15 ip=dns4 grade=A ms=140 measured=1
+#EXTINF:-1 tvg-id="CCTV5" group-title="央视",CCTV5
 http://family-ph.vividnian.com:8188/udp/233.50.201.17:5140
-#EXTINF:-1,CCTV5
+# score=79.56 ip=dns4 grade=A ms=165 measured=1
+#EXTINF:-1 tvg-id="CCTV5" group-title="央视",CCTV5
 http://family-ph.vividnian.com:8188/udp/233.50.200.108:5140
-#EXTINF:-1,CCTV5
+# score=77.11 ip=dns4 grade=A ms=127 measured=1
+#EXTINF:-1 tvg-id="CCTV5" group-title="央视",CCTV5
 http://woc.iiiya.cn:18888/rtp/239.61.3.35:9728
-#EXTINF:-1,CCTV5
-http://e1.woc.iiiya.cn:18888/rtp/239.61.3.35:9728
-#EXTINF:-1,CCTV5
-hybrid-webview://https://tv.cctv.com/live/cctv5/
-#EXTINF:-1,CCTV5
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001818
-#EXTINF:-1,CCTV5+
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226711/1.m3u8
-#EXTINF:-1,CCTV5+
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226731/1.m3u8
-#EXTINF:-1,CCTV5+
-http://family-ph.vividnian.com:8188/udp/233.50.201.220:5140
-#EXTINF:-1,CCTV5+
-http://n2.192372.xyz:8888/rtp/239.3.1.130:8004
-#EXTINF:-1,CCTV5+
-http://woc.iiiya.cn:18888/rtp/239.61.2.171:9014
-#EXTINF:-1,CCTV5+
-http://e1.woc.iiiya.cn:18888/rtp/239.61.2.171:9014
-#EXTINF:-1,CCTV5+
-http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
-#EXTINF:-1,CCTV5+
+# score=84.22 ip=v4 grade=A ms=115 measured=1
+#EXTINF:-1 tvg-id="CCTV5+" group-title="央视",CCTV5+
 http://120.198.84.146:9901/tsfile/live/1005_1.m3u8
-#EXTINF:-1,CCTV5+
-http://120.238.94.82:9901/tsfile/live/1030_1.m3u8
-#EXTINF:-1,CCTV5+
-http://jellyfin.eversouthhangzhou.com.cn:8188/rtp/233.50.201.220:5140
-#EXTINF:-1,CCTV5+
-http://60.30.67.45:8834/rtp/225.1.1.121:5002
-#EXTINF:-1,CCTV5+
+# score=80.99 ip=dns4 grade=A ms=116 measured=1
+#EXTINF:-1 tvg-id="CCTV5+" group-title="央视",CCTV5+
 http://z2m.eversouthhangzhou.com.cn:8188/rtp/233.50.201.220:5140
-#EXTINF:-1,CCTV5+
-hybrid-webview://https://tv.cctv.com/live/cctv5plus/
-#EXTINF:-1,CCTV5+
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001817
-#EXTINF:-1,CCTV6
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226699/1.m3u8
-#EXTINF:-1,CCTV6
-http://family-ph.vividnian.com:8188/udp/233.50.201.198:5140
-#EXTINF:-1,CCTV6
-http://family-ph.vividnian.com:8188/udp/233.50.200.109:5140
-#EXTINF:-1,CCTV6
-http://n2.192372.xyz:8888/rtp/239.3.1.174:8001
-#EXTINF:-1,CCTV6
-http://e1.woc.iiiya.cn:18888/rtp/239.61.3.36:9734
-#EXTINF:-1,CCTV6
-http://woc.iiiya.cn:18888/rtp/239.61.3.36:9734
-#EXTINF:-1,CCTV6
-http://zjhuct.icu:8889/udp/233.50.201.18:5140
-#EXTINF:-1,CCTV6
-http://120.238.84.45:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV6
+# score=80.81 ip=dns4 grade=A ms=123 measured=1
+#EXTINF:-1 tvg-id="CCTV5+" group-title="央视",CCTV5+
+http://jellyfin.eversouthhangzhou.com.cn:8188/rtp/233.50.201.220:5140
+# score=93.56 ip=v4 grade=A ms=40 measured=1
+#EXTINF:-1 tvg-id="CCTV6" group-title="央视",CCTV6
 http://120.198.86.186:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV6
+# score=92.47 ip=v4 grade=A ms=90 measured=1
+#EXTINF:-1 tvg-id="CCTV6" group-title="央视",CCTV6
+http://120.238.84.45:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
+# score=84.15 ip=v4 grade=A ms=83 measured=1
+#EXTINF:-1 tvg-id="CCTV6" group-title="央视",CCTV6
 http://113.200.114.168:20000/hls/6/index.m3u8
-#EXTINF:-1,CCTV6
-hybrid-webview://https://tv.cctv.com/live/cctv6/
-#EXTINF:-1,CCTV7 (CAVS)
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226721/1.m3u8
-#EXTINF:-1,CCTV7 (CAVS)
-http://family-ph.vividnian.com:8188/udp/233.50.200.102:5140
-#EXTINF:-1,CCTV7 (CAVS)
-http://family-ph.vividnian.com:8188/udp/233.50.201.7:5140
-#EXTINF:-1,CCTV7 (CAVS)
+# score=80.24 ip=dns4 grade=A ms=136 measured=1
+#EXTINF:-1 tvg-id="CCTV7 (CAVS)" group-title="央视",CCTV7 (CAVS)
 http://family-ph.vividnian.com:8188/udp/233.50.201.120:5140
-#EXTINF:-1,CCTV7 (CAVS)
-http://e1.woc.iiiya.cn:18888/rtp/239.61.2.175:9038
-#EXTINF:-1,CCTV7 (CAVS)
-http://woc.iiiya.cn:18888/rtp/239.61.2.175:9038
-#EXTINF:-1,CCTV7 (CAVS)
-http://zjhuct.icu:8889/udp/233.50.200.102:5140
-#EXTINF:-1,CCTV7 (CAVS)
-http://jyb7928.host:8066/udp/239.1.1.14:8014
-#EXTINF:-1,CCTV7 (CAVS)
-http://60.30.67.44:8834/rtp/225.1.1.138:5002
-#EXTINF:-1,CCTV7 (CAVS)
-http://60.30.67.44:8834/udp/225.1.1.138:5002
-#EXTINF:-1,CCTV7 (CAVS)
+# score=79.25 ip=dns4 grade=A ms=179 measured=1
+#EXTINF:-1 tvg-id="CCTV7 (CAVS)" group-title="央视",CCTV7 (CAVS)
 http://family-ph.vividnian.com:8188/udp/233.50.200.24:5140
-#EXTINF:-1,CCTV7 (CAVS)
-hybrid-webview://https://tv.cctv.com/live/cctv7/
-#EXTINF:-1,CCTV7 (CAVS)
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600004092
-#EXTINF:-1,CCTV8
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226715/1.m3u8
-#EXTINF:-1,CCTV7 (CAVS)
-http://n2.192372.xyz:8888/rtp/239.3.1.61:8104
-#EXTINF:-1,CCTV8
+# score=78.89 ip=dns4 grade=A ms=196 measured=1
+#EXTINF:-1 tvg-id="CCTV7 (CAVS)" group-title="央视",CCTV7 (CAVS)
+http://family-ph.vividnian.com:8188/udp/233.50.200.102:5140
+# score=92.94 ip=v4 grade=A ms=74 measured=1
+#EXTINF:-1 tvg-id="CCTV8" group-title="央视",CCTV8
 http://120.238.84.45:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV8
-http://n2.192372.xyz:8888/rtp/239.3.1.175:8001
-#EXTINF:-1,CCTV8
+# score=90.7 ip=v4 grade=A ms=65 measured=1
+#EXTINF:-1 tvg-id="CCTV8" group-title="央视",CCTV8
 http://113.57.140.161:10081/newlive/live/hls/9/live.m3u8
-#EXTINF:-1,CCTV9高清 (CAVS)
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226651/1.m3u8
-#EXTINF:-1,CCTV9高清 (CAVS)
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226657/1.m3u8
-#EXTINF:-1,CCTV9高清 (CAVS)
-http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,CCTV9高清 (CAVS)
+# score=77.89 ip=dns4 grade=A ms=198 measured=1
+#EXTINF:-1 tvg-id="CCTV8" group-title="央视",CCTV8
+http://n2.192372.xyz:8888/rtp/239.3.1.175:8001
+# score=93.19 ip=v4 grade=A ms=66 measured=1
+#EXTINF:-1 tvg-id="CCTV9高清 (CAVS)" group-title="央视",CCTV9高清 (CAVS)
 http://120.238.84.45:9901/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV9高清 (CAVS)
-http://n2.192372.xyz:8888/rtp/239.3.1.62:8112
-#EXTINF:-1,CCTV9高清 (CAVS)
+# score=88.6 ip=v4 grade=A ms=141 measured=1
+#EXTINF:-1 tvg-id="CCTV9高清 (CAVS)" group-title="央视",CCTV9高清 (CAVS)
 http://113.57.140.161:10081/newlive/live/hls/10/live.m3u8
-#EXTINF:-1,CCTV9高清 (CAVS)
-http://153.0.171.163:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV9高清 (CAVS)
-http://119.39.9.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,CCTV9高清 (CAVS)
+# score=86.56 ip=dns4 grade=A ms=52 measured=1
+#EXTINF:-1 tvg-id="CCTV9高清 (CAVS)" group-title="央视",CCTV9高清 (CAVS)
 http://play.kankanlive.com/live/1698423397390920.m3u8
-#EXTINF:-1,CCTV9高清 (CAVS)
-https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=d2563f058860620f676158219608c50c
-#EXTINF:-1,CCTV9高清 (CAVS)
-hybrid-webview://https://tv.cctv.com/live/cctvjilu/
-#EXTINF:-1,东方卫视
-http://112.123.243.37:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,东方卫视
-http://n2.192372.xyz:8888/rtp/239.3.1.136:8032
-#EXTINF:-1,东方卫视
-http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,东方卫视
-http://120.198.86.186:9901/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,东方卫视
-https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-#EXTINF:-1,东方卫视
-http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-#EXTINF:-1,东方卫视
-http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
-#EXTINF:-1,北京卫视
-http://n2.192372.xyz:8888/rtp/239.3.1.139:8001
-#EXTINF:-1,北京卫视
-http://n2.192372.xyz:8888/rtp/239.3.1.140:8001
-#EXTINF:-1,北京卫视
-http://n2.192372.xyz:8888/rtp/239.3.1.241:8000
-#EXTINF:-1,北京卫视
-http://120.238.84.45:9901/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,北京卫视
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600002309
-#EXTINF:-1,江苏卫视
-http://n2.192372.xyz:8888/rtp/239.3.1.135:8028
-#EXTINF:-1,江苏卫视
-http://14.127.213.91:4022/udp/239.77.0.90:5146
-#EXTINF:-1,江苏卫视
-http://120.238.84.45:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,江苏卫视
-http://101.wifi98.com:9001/rtp/232.0.0.116:1234
-#EXTINF:-1,江苏卫视
-http://124.90.45.52:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,浙江卫视
-http://n2.192372.xyz:8888/rtp/239.3.1.137:8036
-#EXTINF:-1,浙江卫视
-http://14.127.213.91:4022/udp/239.77.0.89:5146
-#EXTINF:-1,浙江卫视
-http://112.123.243.37:50085/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,江苏卫视
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600002521
-#EXTINF:-1,浙江卫视
-http://family-ph.vividnian.com:8188/udp/233.50.200.145:5140
-#EXTINF:-1,浙江卫视
-http://family-ph.vividnian.com:8188/udp/233.50.201.100:5140
-#EXTINF:-1,浙江卫视
-http://woc.iiiya.cn:18888/rtp/239.61.2.29:8168
-#EXTINF:-1,浙江卫视
-http://120.238.84.45:9901/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,浙江卫视
-http://e1.woc.iiiya.cn:18888/rtp/239.61.2.29:8168
-#EXTINF:-1,浙江卫视
-https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-#EXTINF:-1,浙江卫视
-https://bd-xwl.cztv.com/live/channel4k2160p.m3u8
-#EXTINF:-1,浙江卫视
-https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?$LR•IPV4『线路46』
-#EXTINF:-1,浙江卫视
-http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-#EXTINF:-1,浙江卫视
-http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-#EXTINF:-1,浙江卫视
-http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
-#EXTINF:-1,浙江卫视
-http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
-#EXTINF:-1,浙江卫视
-http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
-#EXTINF:-1,浙江卫视
-http://home.techua.net:8000/udp/225.1.1.112:5002
-#EXTINF:-1,浙江卫视
-http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8#mitv://generationnexxxt.com:19806/7bf4b3a65eaf421ab6d71bd8dcc4547a
-#EXTINF:-1,浙江卫视
-http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
-#EXTINF:-1,浙江卫视
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600002520
-#EXTINF:-1,湖南卫视
-http://n2.192372.xyz:8888/rtp/239.3.1.132:8012
-#EXTINF:-1,湖南卫视
-http://family-ph.vividnian.com:8188/udp/233.50.201.52:5140
-#EXTINF:-1,湖南卫视
-http://woc.iiiya.cn:18888/rtp/239.61.2.31:8180
-#EXTINF:-1,湖南卫视
-http://14.127.213.91:4022/udp/239.77.0.88:5146
-#EXTINF:-1,湖南卫视
-http://118.122.144.115:8888/newlive/live/hls/30/live.m3u8
-#EXTINF:-1,湖南卫视
-http://e1.woc.iiiya.cn:18888/rtp/239.61.2.31:8180
-#EXTINF:-1,湖南卫视
-http://60.30.67.44:8834/udp/225.1.1.114:5002
-#EXTINF:-1,湖南卫视
-https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
-#EXTINF:-1,湖南卫视
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600002475
-#EXTINF:-1,湖南卫视
-http://120.238.84.45:9901/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,东莞新闻
-https://stream.sun0769.com/dgrtv1/mp4tv1_1500/index.m3u8
-#EXTINF:-1,东莞新闻综合
-http://home.szjim.top:4000/udp/239.253.43.104:5146
-#EXTINF:-1,东莞新闻综合
-http://14.127.213.91:4022/udp/239.253.43.104:5146
-#EXTINF:-1,东莞新闻综合
-https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
-#EXTINF:-1,东莞新闻综合
-http://121.10.7.16:4000/udp/239.253.43.104:5146
-#EXTINF:-1,中山综合
-http://121.10.7.16:4000/udp/239.253.43.62:5146
-#EXTINF:-1,中山综合
-http://14.127.213.91:4022/udp/239.253.43.62:5146
-#EXTINF:-1,云浮综合
-http://home.szjim.top:4000/udp/239.77.0.253:5146
-#EXTINF:-1,云浮综合
-http://121.10.7.16:4000/udp/239.77.0.253:5146
-#EXTINF:-1,佛山公共
-http://home.szjim.top:4000/udp/239.253.43.53:5146
-#EXTINF:-1,佛山公共
-http://121.10.7.16:4000/udp/239.253.43.53:5146
-#EXTINF:-1,佛山南海
-http://home.szjim.top:4000/udp/239.253.43.54:5146
-#EXTINF:-1,佛山综合
-http://home.szjim.top:4000/udp/239.253.43.57:5146
-#EXTINF:-1,佛山综合
-http://121.10.7.16:4000/udp/239.253.43.57:5146
-#EXTINF:-1,佛山顺德
-http://home.szjim.top:4000/udp/239.253.43.55:5146
-#EXTINF:-1,大湾区卫视
-http://home.szjim.top:4000/udp/239.77.0.9:5146
-#EXTINF:-1,大湾区卫视
-http://14.127.213.91:4022/udp/239.77.1.12:5146
-#EXTINF:-1,大湾区卫视
-http://14.127.213.91:4022/udp/239.77.0.9:5146
-#EXTINF:-1,岭南戏曲
-http://home.szjim.top:4000/udp/239.77.0.16:5146
-#EXTINF:-1,岭南戏曲
-http://120.238.84.45:9901/tsfile/live/1095_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,岭南戏曲
-http://121.10.7.16:4000/udp/239.77.0.16:5146
-#EXTINF:-1,广东体育
-http://home.szjim.top:4000/udp/239.77.1.97:5146
-#EXTINF:-1,广东体育
-http://home.szjim.top:4000/udp/239.77.0.6:5146
-#EXTINF:-1,广东体育
-http://home.szjim.top:4000/udp/239.77.0.112:5146
-#EXTINF:-1,广东体育
-http://120.238.84.45:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,广东体育
-http://121.10.7.16:4000/udp/239.77.1.97:5146
-#EXTINF:-1,广东体育
-http://121.10.7.16:4000/udp/239.77.0.112:5146
-#EXTINF:-1,广东体育
-http://120.198.86.186:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,广东体育
-http://www.yahao.host:4022/udp/239.77.0.112:5146
-#EXTINF:-1,广东南方卫视高清
-http://120.198.86.186:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,广东南方购物
-http://120.198.86.186:9901/tsfile/live/1127_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,广东卫视
-http://home.szjim.top:4000/udp/239.77.1.19:5146
-#EXTINF:-1,广东卫视
-http://home.szjim.top:4000/udp/239.77.0.166:5146
-#EXTINF:-1,广东卫视
-http://n2.192372.xyz:8888/rtp/239.3.1.142:8048
-#EXTINF:-1,广东卫视
-http://121.10.7.16:4000/udp/239.77.1.19:5146
-#EXTINF:-1,广东卫视
-http://112.123.243.37:50085/tsfile/live/0135_1.m3u8
-#EXTINF:-1,广东卫视
-http://family-ph.vividnian.com:8188/udp/233.50.201.102:5140
-#EXTINF:-1,广东卫视
-http://family-ph.vividnian.com:8188/udp/233.50.201.56:5140
-#EXTINF:-1,广东卫视
-http://113.57.140.161:10081/newlive/live/hls/34/live.m3u8
-#EXTINF:-1,广东卫视
-http://woc.iiiya.cn:18888/rtp/239.61.2.33:8192
-#EXTINF:-1,广东卫视
-http://jyb7928.host:8066/udp/239.1.1.49:8049
-#EXTINF:-1,广东卫视
-http://120.238.84.45:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,广东卫视
-http://120.198.86.186:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,广东卫视
-http://jellyfin.eversouthhangzhou.com.cn:8188/rtp/233.50.201.102:5140
-#EXTINF:-1,广东卫视
-http://z2m.eversouthhangzhou.com.cn:8188/rtp/233.50.201.102:5140
-#EXTINF:-1,广东卫视
-http://home.szjim.top:4000/udp/239.77.0.84:5146
-#EXTINF:-1,广东卫视
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600002485
-#EXTINF:-1,广东国际
-http://home.szjim.top:4000/udp/239.77.0.7:5146
-#EXTINF:-1,广东少儿
-http://home.szjim.top:4000/udp/239.77.0.12:5146
-#EXTINF:-1,广东少儿
-http://121.10.7.16:4000/udp/239.77.0.250:5146
-#EXTINF:-1,广东少儿
-http://line1.huase.ltd:8888/rtp/239.77.0.250:5146
-#EXTINF:-1,广东影视
-http://home.szjim.top:4000/udp/239.77.0.11:5146
-#EXTINF:-1,广东影视
-http://home.szjim.top:4000/udp/239.77.0.217:5146
-#EXTINF:-1,广东影视
-http://120.198.86.186:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,广东房产
-http://14.127.213.91:4022/udp/239.77.0.14:5146
-#EXTINF:-1,广东新闻
-http://home.szjim.top:4000/udp/239.77.0.4:5146
-#EXTINF:-1,广东新闻
-http://120.198.86.186:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,广东新闻
-http://lbyjlt.vv5678.cn:8880/udp/239.77.0.173:5146
-#EXTINF:-1,广东民生
-http://home.szjim.top:4000/udp/239.77.0.225:5146
-#EXTINF:-1,广东民生
-http://120.198.86.186:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,广东民生
-http://121.10.7.16:4000/udp/239.77.0.5:5146
-#EXTINF:-1,广东珠江
-http://home.szjim.top:4000/udp/239.77.1.94:5146
-#EXTINF:-1,广东珠江
-http://121.10.7.16:4000/udp/239.77.1.94:5146
-#EXTINF:-1,广东珠江
-http://120.238.84.45:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,广东珠江
-http://www.yahao.host:4022/udp/239.77.0.1:5146
-#EXTINF:-1,广东珠江
-http://line1.huase.ltd:8888/rtp/239.77.0.1:5146
-#EXTINF:-1,广东移动
-http://home.szjim.top:4000/udp/239.77.0.20:5146
-#EXTINF:-1,广东经济科教
-http://120.198.86.186:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,广州新闻
-http://home.szjim.top:4000/udp/239.253.43.72:5146
-#EXTINF:-1,广州新闻
-http://121.10.7.16:4000/udp/239.253.43.72:5146
-#EXTINF:-1,广州新闻
-https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=c651b79c107d9cde3914d011cbb896a6&txTime=190def3c97d
-#EXTINF:-1,广州新闻
-http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
-#EXTINF:-1,广州竞赛高清
-http://121.10.7.16:4000/udp/239.253.43.75:5146
-#EXTINF:-1,广州竞赛高清
-http://home.szjim.top:4000/udp/239.253.43.75:5146
-#EXTINF:-1,广州综合
-http://121.10.7.16:4000/udp/239.253.43.71:5146
-#EXTINF:-1,广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=82c6bfd1d14bdd5cefbeb40aae404dd5&txTime=194d0c43cd6
-#EXTINF:-1,广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487
-#EXTINF:-1,广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=e381ab098841a0badbf7e11f24143cf7&txTime=18e6ff43701
-#EXTINF:-1,广州综合
-https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
-#EXTINF:-1,广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488
-#EXTINF:-1,广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=9dd8bdb55106c41c87ad50d630b092dd&txTime=18d151ac310
-#EXTINF:-1,广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=e4115b603801e53725e7debad2d4f5da&txTime=18dcb681fec
-#EXTINF:-1,广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=8554699d06aed3f21425480824c75408&txTime=19095f3cb9c
-#EXTINF:-1,广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=18398d13f0baf6bcc29c490266d38d0b&txTime=18dff22cf4d
-#EXTINF:-1,广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=aae0358e06f64d4db4d663321a3fa964&txTime=190def4db74
-#EXTINF:-1,广州综合
-http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
-#EXTINF:-1,广州综合
-http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487
-#EXTINF:-1,惠州公共高清
-http://120.198.86.186:9901/tsfile/live/1114_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,惠州综合高清
-http://120.198.86.186:9901/tsfile/live/1110_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,揭阳综合
-http://121.10.7.16:4000/udp/239.77.0.229:5146
-#EXTINF:-1,汕头经济
-http://lbyjlt.vv5678.cn:8880/udp/239.253.43.46:5146
-#EXTINF:-1,汕头经济生活
-http://home.szjim.top:4000/udp/239.253.43.46:5146
-#EXTINF:-1,汕头经济生活
-http://121.10.7.16:4000/udp/239.253.43.46:5146
-#EXTINF:-1,汕头经济生活
-http://line1.huase.ltd:8888/rtp/239.253.43.46:5146
-#EXTINF:-1,汕头综合
-http://121.10.7.16:4000/udp/239.253.43.45:5146
-#EXTINF:-1,汕头综合
-http://14.127.213.91:4022/udp/239.253.43.45:5146
-#EXTINF:-1,汕尾新闻综合
-http://121.10.7.16:4000/udp/239.77.0.25:5146
-#EXTINF:-1,汕尾新闻综合
-http://home.szjim.top:4000/udp/239.77.1.189:5146
-#EXTINF:-1,江门综合
-http://121.10.7.16:4000/udp/239.77.0.201:5146
-#EXTINF:-1,河源综合
-http://121.10.7.16:4000/udp/239.253.43.213:5146
-#EXTINF:-1,河源综合
-http://home.szjim.top:4000/udp/239.253.43.213:5146
-#EXTINF:-1,河源综合
-http://14.127.213.91:4022/udp/239.253.43.213:5146
-#EXTINF:-1,河源综合
-http://line1.huase.ltd:8888/rtp/239.253.43.213:5146
-#EXTINF:-1,深圳体育健康
-http://121.10.7.16:4000/udp/239.77.1.8:5146
-#EXTINF:-1,深圳体育健康
-http://home.szjim.top:4000/udp/239.77.1.8:5146
-#EXTINF:-1,深圳公共频道
-http://home.szjim.top:4000/udp/239.77.1.9:5146
-#EXTINF:-1,深圳卫视
-http://zjhuct.icu:8889/udp/233.50.200.188:5140
-#EXTINF:-1,深圳卫视
-http://14.127.213.91:4022/udp/239.77.0.92:5146
-#EXTINF:-1,深圳卫视
-http://60.30.67.44:8834/udp/225.1.1.117:5002
-#EXTINF:-1,深圳卫视
-http://jellyfin.eversouthhangzhou.com.cn:8188/rtp/233.50.201.101:5140
-#EXTINF:-1,深圳卫视
-http://z2m.eversouthhangzhou.com.cn:8188/rtp/233.50.201.101:5140
-#EXTINF:-1,深圳卫视
-http://www.ct123.online:8188/rtp/239.254.96.137:8896
-#EXTINF:-1,深圳卫视
-http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.134:8020
-#EXTINF:-1,深圳卫视
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600002481
-#EXTINF:-1,深圳少儿
-http://121.10.7.16:4000/udp/239.77.1.244:5146
-#EXTINF:-1,深圳电视剧
-http://home.szjim.top:4000/udp/239.77.1.7:5146
-#EXTINF:-1,深圳电视剧
-http://121.10.7.16:4000/udp/239.77.1.7:5146
-#EXTINF:-1,深圳电视剧
-http://121.10.7.16:4000/udp/239.77.1.177:5146
-#EXTINF:-1,深圳电视剧
-http://14.127.213.91:4022/udp/239.77.1.125:5146
-#EXTINF:-1,深圳移动电视
-http://home.szjim.top:4000/udp/239.77.1.175:5146
-#EXTINF:-1,深圳都市
-http://14.127.213.91:4022/udp/239.77.1.124:5146
-#EXTINF:-1,深圳都市
-http://home.szjim.top:4000/udp/239.77.1.124:5146
-#EXTINF:-1,深圳都市
-http://home.szjim.top:4000/udp/239.77.1.176:5146
-#EXTINF:-1,深圳龙岗
-http://121.10.7.16:4000/udp/239.77.1.223:5146
-#EXTINF:-1,清远新闻综合
-http://121.10.7.16:4000/udp/239.253.43.33:5146
-#EXTINF:-1,清远新闻综合
-http://home.szjim.top:4000/udp/239.253.43.33:5146
-#EXTINF:-1,珠江高清
-http://120.198.86.186:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,肇庆综合
-http://121.10.7.16:4000/udp/239.253.43.1:5146
-#EXTINF:-1,肇庆综合
-http://14.127.213.91:4022/udp/239.253.43.1:5146
-#EXTINF:-1,肇庆综合
-http://home.szjim.top:4000/udp/239.253.43.1:5146
-#EXTINF:-1,茂名综合
-http://121.10.7.16:4000/udp/239.77.0.206:5146
-#EXTINF:-1,韶关新闻综合
-http://home.szjim.top:4000/udp/239.77.0.117:5146
-#EXTINF:-1,韶关新闻综合
-http://121.10.7.16:4000/udp/239.77.0.117:5146
-#EXTINF:-1,韶关绿色生活
-http://121.10.7.16:4000/udp/239.77.0.119:5146
-#EXTINF:-1,韶关绿色生活
-http://home.szjim.top:4000/udp/239.77.0.119:5146
-#EXTINF:-1,CHC动作电影
-http://woc.iiiya.cn:18888/rtp/239.61.3.16:9616
-#EXTINF:-1,CHC动作电影
+# score=98.39 ip=v4 grade=A ms=148 measured=1
+#EXTINF:-1 tvg-id="CCTV10" group-title="央视",CCTV10
+http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226708/1.m3u8
+# score=92.93 ip=v4 grade=A ms=59 measured=1
+#EXTINF:-1 tvg-id="CCTV10" group-title="央视",CCTV10
+http://120.198.86.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
+# score=89.67 ip=v4 grade=A ms=100 measured=1
+#EXTINF:-1 tvg-id="CCTV10" group-title="央视",CCTV10
+http://113.57.140.161:10081/newlive/live/hls/11/live.m3u8
+# score=93.59 ip=v4 grade=A ms=39 measured=1
+#EXTINF:-1 tvg-id="CCTV11" group-title="央视",CCTV11
+http://120.198.86.186:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
+# score=89.53 ip=v4 grade=A ms=105 measured=1
+#EXTINF:-1 tvg-id="CCTV11" group-title="央视",CCTV11
+http://113.57.140.161:10081/newlive/live/hls/12/live.m3u8
+# score=85.83 ip=v4 grade=A ms=127 measured=1
+#EXTINF:-1 tvg-id="CCTV11" group-title="央视",CCTV11
+http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
+# score=86.86 ip=v4 grade=A ms=89 measured=1
+#EXTINF:-1 tvg-id="CCTV12 (CAVS)" group-title="央视",CCTV12 (CAVS)
+http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
+# score=80.17 ip=dns4 grade=A ms=139 measured=1
+#EXTINF:-1 tvg-id="CCTV12 (CAVS)" group-title="央视",CCTV12 (CAVS)
+http://family-ph.vividnian.com:8188/udp/233.50.201.123:5140
+# score=79.9 ip=dns4 grade=A ms=150 measured=1
+#EXTINF:-1 tvg-id="CCTV12 (CAVS)" group-title="央视",CCTV12 (CAVS)
+http://family-ph.vividnian.com:8188/udp/233.50.201.12:5140
+# score=92.61 ip=v4 grade=A ms=85 measured=1
+#EXTINF:-1 tvg-id="CCTV13" group-title="央视",CCTV13
+http://120.238.84.45:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
+# score=89.75 ip=v4 grade=A ms=97 measured=1
+#EXTINF:-1 tvg-id="CCTV13" group-title="央视",CCTV13
+http://113.57.140.161:10081/newlive/live/hls/14/live.m3u8
+# score=80.81 ip=v4 grade=A ms=92 measured=1
+#EXTINF:-1 tvg-id="CCTV13" group-title="央视",CCTV13
+http://121.10.7.16:4000/udp/239.77.0.188:5146
+# score=92.94 ip=v4 grade=A ms=74 measured=1
+#EXTINF:-1 tvg-id="CCTV14" group-title="央视",CCTV14
+http://120.238.84.45:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
+# score=79.6 ip=dns4 grade=A ms=163 measured=1
+#EXTINF:-1 tvg-id="CCTV14" group-title="央视",CCTV14
+http://family-ph.vividnian.com:8188/udp/233.50.200.20:5140
+# score=79.58 ip=dns4 grade=A ms=164 measured=1
+#EXTINF:-1 tvg-id="CCTV14" group-title="央视",CCTV14
+http://family-ph.vividnian.com:8188/udp/233.50.201.14:5140
+# score=92.05 ip=v4 grade=A ms=105 measured=1
+#EXTINF:-1 tvg-id="CCTV15" group-title="央视",CCTV15
+http://120.238.84.45:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
+# score=80.1 ip=dns4 grade=A ms=142 measured=1
+#EXTINF:-1 tvg-id="CCTV15" group-title="央视",CCTV15
+http://family-ph.vividnian.com:8188/udp/233.50.201.15:5140
+# score=78.51 ip=dns4 grade=A ms=138 measured=1
+#EXTINF:-1 tvg-id="CCTV15" group-title="央视",CCTV15
+http://zjhuct.icu:8889/udp/233.50.201.15:5140
+# score=97.69 ip=v4 grade=A ms=179 measured=1
+#EXTINF:-1 tvg-id="CCTV16" group-title="央视",CCTV16
+http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226825/1.m3u8
+# score=80.1 ip=dns4 grade=A ms=142 measured=1
+#EXTINF:-1 tvg-id="CCTV16" group-title="央视",CCTV16
+http://family-ph.vividnian.com:8188/udp/233.50.201.192:5140
+# score=79.74 ip=dns4 grade=A ms=157 measured=1
+#EXTINF:-1 tvg-id="CCTV16" group-title="央视",CCTV16
+http://family-ph.vividnian.com:8188/udp/233.50.200.112:5140
+# score=79.67 ip=dns4 grade=A ms=160 measured=1
+#EXTINF:-1 tvg-id="CCTV17" group-title="央视",CCTV17
+http://family-ph.vividnian.com:8188/udp/233.50.201.35:5140
+# score=78.58 ip=dns4 grade=A ms=211 measured=1
+#EXTINF:-1 tvg-id="CCTV17" group-title="央视",CCTV17
+http://family-ph.vividnian.com:8188/udp/233.50.200.113:5140
+# score=78.04 ip=v4 grade=A ms=274 measured=1
+#EXTINF:-1 tvg-id="CCTV17" group-title="央视",CCTV17
+http://60.30.67.44:8834/udp/225.1.2.52:5002
+# score=91.42 ip=v4 grade=A ms=129 measured=1
+#EXTINF:-1 tvg-id="CHC动作电影" group-title="卫视",CHC动作电影
 http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CHC动作电影
+# score=77.34 ip=dns4 grade=A ms=118 measured=1
+#EXTINF:-1 tvg-id="CHC动作电影" group-title="卫视",CHC动作电影
+http://woc.iiiya.cn:18888/rtp/239.61.3.16:9616
+# score=73.74 ip=dns4 grade=A ms=132 measured=1
+#EXTINF:-1 tvg-id="CHC动作电影" group-title="卫视",CHC动作电影
 http://e1.woc.iiiya.cn:18888/rtp/239.61.3.16:9616
-#EXTINF:-1,CHC家庭影院
+# score=77.75 ip=v4 grade=A ms=292 measured=1
+#EXTINF:-1 tvg-id="CHC家庭影院" group-title="卫视",CHC家庭影院
 http://60.30.67.44:8834/udp/225.1.1.213:5002
-#EXTINF:-1,CHC影迷电影
+# score=77.39 ip=v4 grade=A ms=315 measured=1
+#EXTINF:-1 tvg-id="CHC影迷电影" group-title="卫视",CHC影迷电影
 http://60.30.67.44:8834/rtp/225.1.1.214:5002
-#EXTINF:-1,三沙卫视
-http://woc.iiiya.cn:18888/rtp/239.61.3.10:9578
-#EXTINF:-1,三沙卫视
-http://jyb7928.host:8066/udp/239.1.1.70:8070
-#EXTINF:-1,三沙卫视
-http://60.30.67.44:8834/udp/225.1.2.181:5002
-#EXTINF:-1,三沙卫视
+# score=78.74 ip=v4 grade=A ms=234 measured=1
+#EXTINF:-1 tvg-id="三沙卫视" group-title="卫视",三沙卫视
 http://60.30.67.44:8834/rtp/225.1.2.181:5002
-#EXTINF:-1,三沙卫视
-http://e1.woc.iiiya.cn:18888/rtp/239.61.3.10:9578
-#EXTINF:-1,三沙卫视
+# score=78.31 ip=v4 grade=A ms=334 measured=1
+#EXTINF:-1 tvg-id="三沙卫视" group-title="卫视",三沙卫视
 http://60.30.67.45:8834/rtp/225.1.2.181:5002
-#EXTINF:-1,三沙卫视
-http://n2.192372.xyz:8888/rtp/239.3.1.155:4120
-#EXTINF:-1,东南卫视
-http://n2.192372.xyz:8888/rtp/239.3.1.156:8148
-#EXTINF:-1,东南卫视
-http://family-ph.vividnian.com:8188/udp/233.50.201.146:5140
-#EXTINF:-1,东南卫视
-http://family-ph.vividnian.com:8188/udp/233.50.201.58:5140
-#EXTINF:-1,东南卫视
+# score=78.23 ip=dns4 grade=A ms=176 measured=1
+#EXTINF:-1 tvg-id="三沙卫视" group-title="卫视",三沙卫视
+http://jyb7928.host:8066/udp/239.1.1.70:8070
+# score=92.27 ip=v4 grade=A ms=97 measured=1
+#EXTINF:-1 tvg-id="东南卫视" group-title="卫视",东南卫视
 http://120.238.84.45:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,东南卫视
-http://e1.woc.iiiya.cn:18888/rtp/239.61.2.132:8708
-#EXTINF:-1,东南卫视
-http://61.49.164.102:1314/rtp/239.3.1.156:8148
-#EXTINF:-1,东南卫视
+# score=80.07 ip=v4 grade=A ms=437 measured=1
+#EXTINF:-1 tvg-id="东南卫视" group-title="卫视",东南卫视
 http://58.56.162.102:4466/newlive/live/hls/28/live.m3u8
-#EXTINF:-1,东南卫视
-http://36.136.38.87:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,云南卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.46:5140
-#EXTINF:-1,云南卫视HD
+# score=79.65 ip=dns4 grade=A ms=161 measured=1
+#EXTINF:-1 tvg-id="东南卫视" group-title="卫视",东南卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.58:5140
+# score=93.59 ip=v4 grade=A ms=39 measured=1
+#EXTINF:-1 tvg-id="东方卫视" group-title="卫视",东方卫视
+http://120.198.86.186:9901/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&authid=0
+# score=92.21 ip=v4 grade=A ms=99 measured=1
+#EXTINF:-1 tvg-id="东方卫视" group-title="卫视",东方卫视
+http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
+# score=87.84 ip=dns4 grade=A ms=174 measured=1
+#EXTINF:-1 tvg-id="东方卫视" group-title="卫视",东方卫视
+http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+# score=81.12 ip=dns4 grade=A ms=210 measured=1
+#EXTINF:-1 tvg-id="东莞新闻" group-title="卫视",东莞新闻
+https://stream.sun0769.com/dgrtv1/mp4tv1_1500/index.m3u8
+# score=81.43 ip=v4 grade=A ms=71 measured=1
+#EXTINF:-1 tvg-id="东莞新闻综合" group-title="卫视",东莞新闻综合
+http://121.10.7.16:4000/udp/239.253.43.104:5146
+# score=74.22 ip=v4 grade=A ms=352 measured=1
+#EXTINF:-1 tvg-id="东莞新闻综合" group-title="卫视",东莞新闻综合
+http://14.127.213.91:4022/udp/239.253.43.104:5146
+# score=74.13 ip=dns4 grade=A ms=1944 measured=1
+#EXTINF:-1 tvg-id="东莞新闻综合" group-title="卫视",东莞新闻综合
+https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
+# score=80.73 ip=v4 grade=A ms=95 measured=1
+#EXTINF:-1 tvg-id="中山综合" group-title="卫视",中山综合
+http://121.10.7.16:4000/udp/239.253.43.62:5146
+# score=65.33 ip=v4 grade=A ms=3012 measured=1
+#EXTINF:-1 tvg-id="中山综合" group-title="卫视",中山综合
+http://14.127.213.91:4022/udp/239.253.43.62:5146
+# score=80.42 ip=dns4 grade=A ms=129 measured=1
+#EXTINF:-1 tvg-id="云南卫视HD" group-title="卫视",云南卫视HD
 http://family-ph.vividnian.com:8188/udp/233.50.200.115:5140
-#EXTINF:-1,云南卫视HD
+# score=79.54 ip=dns4 grade=A ms=166 measured=1
+#EXTINF:-1 tvg-id="云南卫视HD" group-title="卫视",云南卫视HD
+http://family-ph.vividnian.com:8188/udp/233.50.201.46:5140
+# score=77.85 ip=dns4 grade=A ms=200 measured=1
+#EXTINF:-1 tvg-id="云南卫视HD" group-title="卫视",云南卫视HD
 http://n2.192372.xyz:8888/rtp/239.3.1.26:8108
-#EXTINF:-1,云南卫视HD
-http://woc.iiiya.cn:18888/rtp/239.61.2.61:8360
-#EXTINF:-1,云南卫视HD
-http://e1.woc.iiiya.cn:18888/rtp/239.61.2.61:8360
-#EXTINF:-1,云南卫视HD
-http://jyb7928.host:8066/udp/239.1.1.54:8054
-#EXTINF:-1,云南卫视HD
-http://line1.huase.ltd:8888/rtp/239.253.43.37:5146
-#EXTINF:-1,云南卫视HD
-http://line1.huase.ltd:8888/rtp/239.253.43.100:5146
-#EXTINF:-1,人间卫视
+# score=80.96 ip=v4 grade=A ms=87 measured=1
+#EXTINF:-1 tvg-id="云浮综合" group-title="卫视",云浮综合
+http://121.10.7.16:4000/udp/239.77.0.253:5146
+# score=72.35 ip=dns4 grade=A ms=348 measured=1
+#EXTINF:-1 tvg-id="云浮综合" group-title="卫视",云浮综合
+http://home.szjim.top:4000/udp/239.77.0.253:5146
+# score=82.75 ip=v4 grade=A ms=1095 measured=1
+#EXTINF:-1 tvg-id="人间卫视" group-title="卫视",人间卫视
 http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
-#EXTINF:-1,内蒙古卫视
-http://n2.192372.xyz:8888/rtp/239.3.1.43:8176
-#EXTINF:-1,内蒙古卫视
-http://woc.iiiya.cn:18888/rtp/239.61.2.226:9344
-#EXTINF:-1,内蒙古卫视
-http://e1.woc.iiiya.cn:18888/rtp/239.61.2.226:9344
-#EXTINF:-1,内蒙古卫视
+# score=80.45 ip=v4 grade=A ms=105 measured=1
+#EXTINF:-1 tvg-id="佛山公共" group-title="卫视",佛山公共
+http://121.10.7.16:4000/udp/239.253.43.53:5146
+# score=70.42 ip=dns4 grade=A ms=514 measured=1
+#EXTINF:-1 tvg-id="佛山公共" group-title="卫视",佛山公共
+http://home.szjim.top:4000/udp/239.253.43.53:5146
+# score=71.02 ip=dns4 grade=A ms=456 measured=1
+#EXTINF:-1 tvg-id="佛山南海" group-title="卫视",佛山南海
+http://home.szjim.top:4000/udp/239.253.43.54:5146
+# score=77.38 ip=v4 grade=A ms=243 measured=1
+#EXTINF:-1 tvg-id="佛山综合" group-title="卫视",佛山综合
+http://121.10.7.16:4000/udp/239.253.43.57:5146
+# score=72.31 ip=dns4 grade=A ms=351 measured=1
+#EXTINF:-1 tvg-id="佛山综合" group-title="卫视",佛山综合
+http://home.szjim.top:4000/udp/239.253.43.57:5146
+# score=72.23 ip=dns4 grade=A ms=357 measured=1
+#EXTINF:-1 tvg-id="佛山顺德" group-title="卫视",佛山顺德
+http://home.szjim.top:4000/udp/239.253.43.55:5146
+# score=85.87 ip=dns4 grade=A ms=236 measured=1
+#EXTINF:-1 tvg-id="内蒙古卫视" group-title="卫视",内蒙古卫视
 http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
-#EXTINF:-1,内蒙古卫视
-http://183.237.95.108:9901/tsfile/live/1039_1.m3u8
-#EXTINF:-1,内蒙古卫视
+# score=78.69 ip=dns4 grade=A ms=161 measured=1
+#EXTINF:-1 tvg-id="内蒙古卫视" group-title="卫视",内蒙古卫视
 http://home.pinkfloyd.cn:5000/rtp/238.1.78.103:6696
-#EXTINF:-1,吉林卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.48:5140
-#EXTINF:-1,吉林卫视HD
-http://n2.192372.xyz:8888/rtp/239.3.1.240:8172
-#EXTINF:-1,吉林卫视HD
-http://60.30.67.44:8834/udp/225.1.2.26:5002
-#EXTINF:-1,吉林卫视HD
-http://60.30.67.44:8834/rtp/225.1.2.26:5002
-#EXTINF:-1,吉林卫视HD
-http://119.39.9.8:9901/tsfile/live/0116_2.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,吉林卫视HD
-http://119.39.9.8:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,吉林卫视HD
-http://61.138.99.166:10089/hls/71/index.m3u8
-#EXTINF:-1,吉林卫视HD
+# score=77.85 ip=dns4 grade=A ms=200 measured=1
+#EXTINF:-1 tvg-id="内蒙古卫视" group-title="卫视",内蒙古卫视
+http://n2.192372.xyz:8888/rtp/239.3.1.43:8176
+# score=93.22 ip=v4 grade=A ms=65 measured=1
+#EXTINF:-1 tvg-id="北京卫视" group-title="卫视",北京卫视
+http://120.238.84.45:9901/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0
+# score=77.97 ip=dns4 grade=A ms=194 measured=1
+#EXTINF:-1 tvg-id="北京卫视" group-title="卫视",北京卫视
+http://n2.192372.xyz:8888/rtp/239.3.1.241:8000
+# score=77.81 ip=dns4 grade=A ms=202 measured=1
+#EXTINF:-1 tvg-id="北京卫视" group-title="卫视",北京卫视
+http://n2.192372.xyz:8888/rtp/239.3.1.140:8001
+# score=93.59 ip=v4 grade=A ms=39 measured=1
+#EXTINF:-1 tvg-id="吉林卫视HD" group-title="卫视",吉林卫视HD
 http://120.198.86.186:9901/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,吉林卫视HD
+# score=86.89 ip=v4 grade=A ms=88 measured=1
+#EXTINF:-1 tvg-id="吉林卫视HD" group-title="卫视",吉林卫视HD
 http://112.123.243.37:50085/tsfile/live/0116_1.m3u8
-#EXTINF:-1,哈尔滨影视
+# score=79.98 ip=dns4 grade=A ms=147 measured=1
+#EXTINF:-1 tvg-id="吉林卫视HD" group-title="卫视",吉林卫视HD
+http://family-ph.vividnian.com:8188/udp/233.50.201.48:5140
+# score=26.2 ip=dns grade=C ms=7 measured=1
+#EXTINF:-1 tvg-id="哈尔滨影视" group-title="卫视",哈尔滨影视
 http://stream.hrbtv.net/yspd/sd/live.m3u8
-#EXTINF:-1,四川卫视HD
+# score=79.83 ip=dns4 grade=A ms=153 measured=1
+#EXTINF:-1 tvg-id="四川卫视HD" group-title="卫视",四川卫视HD
 http://family-ph.vividnian.com:8188/udp/233.50.201.61:5140
-#EXTINF:-1,四川卫视HD
-http://n2.192372.xyz:8888/rtp/239.3.1.29:8288
-#EXTINF:-1,四川卫视HD
-http://jyb7928.host:8066/udp/239.1.1.29:8029
-#EXTINF:-1,四川卫视HD
-http://60.30.67.44:8834/rtp/225.1.1.123:5002
-#EXTINF:-1,四川卫视HD
-http://zjhuct.icu:8889/udp/233.50.201.139:5140
-#EXTINF:-1,四川卫视HD
+# score=78.96 ip=v4 grade=A ms=291 measured=1
+#EXTINF:-1 tvg-id="四川卫视HD" group-title="卫视",四川卫视HD
 http://60.30.67.45:8834/rtp/225.1.1.123:5002
-#EXTINF:-1,四川卫视HD
-http://www.3872327.top:1225/rtp/239.254.96.90:8514
-#EXTINF:-1,天津卫视HD
-http://112.123.243.37:50085/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,天津卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.47:5140
-#EXTINF:-1,天津卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.200.104:5140
-#EXTINF:-1,天津卫视HD
-http://n2.192372.xyz:8888/rtp/239.3.1.141:1234
-#EXTINF:-1,天津卫视HD
-http://120.238.84.45:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,天津卫视HD
-http://woc.iiiya.cn:18888/rtp/239.61.2.180:9068
-#EXTINF:-1,天津卫视HD
-http://e1.woc.iiiya.cn:18888/rtp/239.61.2.180:9068
-#EXTINF:-1,宁夏卫视
-http://family-ph.vividnian.com:8188/udp/233.50.201.57:5140
-#EXTINF:-1,宁夏卫视
-http://120.238.84.45:9901/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,宁夏卫视
-http://woc.iiiya.cn:18888/rtp/239.61.2.56:8330
-#EXTINF:-1,宁夏卫视
-http://e1.woc.iiiya.cn:18888/rtp/239.61.2.56:8330
-#EXTINF:-1,宁夏卫视
-http://jyb7928.host:8066/udp/239.1.1.56:8056
-#EXTINF:-1,宁夏卫视
-http://120.198.86.186:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,宁夏卫视
-http://112.123.243.37:50085/tsfile/live/0125_1.m3u8
-#EXTINF:-1,安徽卫视HD
-http://n2.192372.xyz:8888/rtp/239.3.1.211:8064
-#EXTINF:-1,安徽卫视HD
-http://120.238.84.45:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,安徽卫视HD
-http://woc.iiiya.cn:18888/rtp/239.61.2.248:9476
-#EXTINF:-1,安徽卫视HD
-http://e1.woc.iiiya.cn:18888/rtp/239.61.2.248:9476
-#EXTINF:-1,安徽卫视HD
-http://121.10.7.16:4000/udp/239.77.1.92:5146
-#EXTINF:-1,安徽卫视HD
-http://118.122.144.115:8888/newlive/live/hls/40/live.m3u8
-#EXTINF:-1,安徽卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.62:5140
-#EXTINF:-1,安徽卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.200.106:5140
-#EXTINF:-1,安徽卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.113:5140
-#EXTINF:-1,山东卫视HD
-http://n2.192372.xyz:8888/rtp/239.3.1.209:8052
-#EXTINF:-1,山东卫视HD
-http://n2.192372.xyz:8888/rtp/239.3.1.144:3005
-#EXTINF:-1,山东卫视HD
-http://home.szjim.top:4000/udp/239.77.0.94:5146
-#EXTINF:-1,山东卫视HD
-http://120.238.84.45:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,山东卫视HD
-http://14.127.213.91:4022/udp/239.77.0.94:5146
-#EXTINF:-1,山东卫视HD
-http://jyb7928.host:8066/udp/239.1.1.47:8047
-#EXTINF:-1,山东卫视HD
-http://zjhuct.icu:8889/udp/233.50.201.64:5140
-#EXTINF:-1,山东卫视HD
-http://58.56.162.102:4466/newlive/live/hls/48/live.m3u8
-#EXTINF:-1,山东卫视HD
-http://gfr.x3322.net:9901/tsfile/live/1098_1.m3u8
-#EXTINF:-1,山东卫视HD
-http://fuxin.yunjifei.top:999/tsfile/live/0131_1.m3u8?key=txiptv
-#EXTINF:-1,山东卫视HD
-http://www.yyf1991.top:9999/rtp/233.18.204.125:5140
-#EXTINF:-1,山东卫视HD
-http://fb4wd00001.f3322.net:1111/rtp/232.0.0.78:1234
-#EXTINF:-1,山东卫视HD
-http://120.198.86.186:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,山东卫视HD
-http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,山东卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.105:5140
-#EXTINF:-1,山西卫视HD
-http://120.198.86.186:9901/tsfile/live/1084_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,山西卫视HD
-http://112.123.243.37:50085/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,山西卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.51:5140
-#EXTINF:-1,山西卫视HD
-http://120.238.84.45:9901/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,山西卫视HD
-http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
-#EXTINF:-1,山西卫视HD
-http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226704/1.m3u8
-#EXTINF:-1,广西卫视HD
-http://120.238.84.45:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,广西卫视HD
-http://n2.192372.xyz:8888/rtp/239.3.1.39:8300
-#EXTINF:-1,广西卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.49:5140
-#EXTINF:-1,广西卫视HD
-http://119.39.9.8:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,广西卫视HD
-http://line1.huase.ltd:8888/rtp/239.77.0.139:5146
-#EXTINF:-1,广西卫视HD
-http://60.30.67.44:8834/udp/225.1.2.81:5002
-#EXTINF:-1,广西卫视HD
-http://36.136.38.87:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,广西卫视HD
-http://121.10.7.16:4000/udp/239.253.43.36:5146
-#EXTINF:-1,新疆卫视
-http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,新疆卫视
-http://112.123.243.37:50085/tsfile/live/0143_1.m3u8
-#EXTINF:-1,新疆卫视
-http://woc.iiiya.cn:18888/rtp/239.61.2.227:9350
-#EXTINF:-1,新疆卫视
-http://jyb7928.host:8066/udp/239.1.1.59:8059
-#EXTINF:-1,新疆卫视
-http://222.71.55.147:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,新疆卫视
-http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd%3Bhttp%3A%2F%2F218.84.12.186%3A8001%2Fhls%2Fmain%2Fplaylist.m3u8zxinjd=
-#EXTINF:-1,江西卫视HD
-http://120.238.84.45:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,江西卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.53:5140
-#EXTINF:-1,江西卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.200.119:5140
-#EXTINF:-1,江西卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.145:5140
-#EXTINF:-1,江西卫视HD
-http://119.39.9.8:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,江西卫视HD
-http://121.10.7.16:4000/udp/239.77.0.149:5146
-#EXTINF:-1,江西卫视HD
-http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.123:8164
-#EXTINF:-1,江西卫视HD
-http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,河北卫视HD
-http://120.238.84.45:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,河北卫视HD
-http://n2.192372.xyz:8888/rtp/239.3.1.148:8072
-#EXTINF:-1,河北卫视HD
-http://e1.woc.iiiya.cn:18888/rtp/239.61.2.57:8336
-#EXTINF:-1,河北卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.50:5140
-#EXTINF:-1,河北卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.200.105:5140
-#EXTINF:-1,河北卫视HD
-http://jyb7928.host:8066/udp/239.1.1.48:8048
-#EXTINF:-1,河北卫视HD
-http://118.122.144.115:8888/newlive/live/hls/33/live.m3u8
-#EXTINF:-1,河北卫视HD
-http://zjhuct.icu:8889/udp/233.50.201.50:5140
-#EXTINF:-1,河北卫视HD
-http://zjhuct.icu:8889/udp/233.50.200.105:5140
-#EXTINF:-1,河北卫视HD
-http://60.30.67.44:8834/udp/225.1.2.27:5002
-#EXTINF:-1,河北卫视HD
-http://60.30.67.44:8834/rtp/225.1.2.27:5002
-#EXTINF:-1,河北卫视HD
-http://121.10.7.16:4000/udp/239.77.1.214:5146
-#EXTINF:-1,河北卫视HD
-http://60.30.67.45:8834/rtp/225.1.2.27:5002
-#EXTINF:-1,河北卫视HD
-http://61.49.164.102:1314/rtp/239.3.1.148:8072
-#EXTINF:-1,河北卫视HD
-http://www.3872327.top:1225/rtp/239.254.96.113:9616
-#EXTINF:-1,河南卫视HD
-http://120.238.84.45:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,河南卫视HD
-http://e1.woc.iiiya.cn:18888/rtp/239.61.2.59:8348
-#EXTINF:-1,河南卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.144:5140
-#EXTINF:-1,河南卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.44:5140
-#EXTINF:-1,河南卫视HD
-http://woc.iiiya.cn:18888/rtp/239.61.2.59:8348
-#EXTINF:-1,河南卫视HD
-http://60.30.67.44:8834/rtp/225.1.2.61:5002
-#EXTINF:-1,河南卫视HD
-http://60.30.67.44:8834/udp/225.1.2.61:5002
-#EXTINF:-1,河南卫视HD
-http://121.10.7.16:4000/udp/239.77.1.229:5146
-#EXTINF:-1,河南卫视HD
-http://60.30.67.45:8834/rtp/225.1.2.61:5002
-#EXTINF:-1,河南卫视HD
-http://www.yyf1991.top:9999/rtp/233.18.204.105:5140
-#EXTINF:-1,河南卫视HD
-http://fb4wd00001.f3322.net:1111/rtp/232.0.0.80:1234
-#EXTINF:-1,河南卫视HD
-http://120.237.39.10:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1,河南卫视HD
-https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481
-#EXTINF:-1,河南卫视HD
-http://tv.zhangzp.top:4022/udp/239.125.1.156:4130
-#EXTINF:-1,湖南娱乐
-https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNYLMPP360.m3u8
-#EXTINF:-1,苏州4K
-https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
-#EXTINF:-1,贵州卫视HD
-http://120.238.84.45:9901/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,贵州卫视HD
-http://n2.192372.xyz:8888/rtp/239.3.1.149:8076
-#EXTINF:-1,贵州卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.69:5140
-#EXTINF:-1,贵州卫视HD
-http://jyb7928.host:8066/udp/239.1.1.43:8043
-#EXTINF:-1,贵州卫视HD
-http://118.122.144.115:8888/newlive/live/hls/39/live.m3u8
-#EXTINF:-1,贵州卫视HD
-http://line1.huase.ltd:8888/rtp/239.77.0.230:5146
-#EXTINF:-1,贵州卫视HD
-http://60.30.67.44:8834/udp/225.1.2.28:5002
-#EXTINF:-1,贵州卫视HD
-http://121.10.7.16:4000/udp/239.77.0.230:5146
-#EXTINF:-1,辽宁卫视HD
-http://120.238.84.45:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,辽宁卫视HD
-http://n2.192372.xyz:8888/rtp/239.3.1.210:8056
-#EXTINF:-1,辽宁卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.60:5140
-#EXTINF:-1,辽宁卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.141:5140
-#EXTINF:-1,辽宁卫视HD
-http://woc.iiiya.cn:18888/rtp/239.61.2.181:9074
-#EXTINF:-1,辽宁卫视HD
-http://119.39.9.8:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1,辽宁卫视HD
-http://zjhuct.icu:8889/udp/233.50.201.141:5140
-#EXTINF:-1,辽宁卫视HD
-http://121.10.7.16:4000/udp/239.77.1.103:5146
-#EXTINF:-1,辽宁卫视HD
-http://121.10.7.16:4000/udp/239.77.0.123:5146
-#EXTINF:-1,辽宁卫视HD
-http://111.59.24.227:8181/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,辽宁卫视HD
-http://www.siyao.xin:4000/rtp/225.1.4.167:1208
-#EXTINF:-1,辽宁卫视HD
-http://120.198.86.186:9901/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,重庆卫视HD
-http://120.238.84.45:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,重庆卫视HD
-http://n2.192372.xyz:8888/rtp/239.3.1.122:8160
-#EXTINF:-1,重庆卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.66:5140
-#EXTINF:-1,重庆卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.200.114:5140
-#EXTINF:-1,重庆卫视HD
-http://zjhuct.icu:8889/udp/233.50.201.66:5140
-#EXTINF:-1,重庆卫视HD
-http://zjhuct.icu:8889/udp/233.50.201.143:5140
-#EXTINF:-1,重庆卫视HD
-http://60.30.67.44:8834/udp/225.1.1.155:5002
-#EXTINF:-1,重庆卫视HD
-http://home.pinkfloyd.cn:5000/rtp/238.1.78.31:6176
-#EXTINF:-1,重庆卫视HD
-http://114.250.20.79:4022/rtp/239.3.1.122:8160
-#EXTINF:-1,重庆卫视HD
-http://120.198.86.186:9901/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,金鹰纪实
-http://jyb7928.host:8066/udp/239.1.1.63:8063
-#EXTINF:-1,金鹰纪实
-http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226667/1.m3u8
-#EXTINF:-1,陕西卫视HD
-http://120.238.84.45:9901/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,陕西卫视HD
-http://n2.192372.xyz:8888/rtp/239.3.1.41:8140
-#EXTINF:-1,陕西卫视HD
-http://e1.woc.iiiya.cn:18888/rtp/239.61.2.38:8222
-#EXTINF:-1,陕西卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.59:5140
-#EXTINF:-1,陕西卫视HD
-http://jyb7928.host:8066/udp/239.1.1.50:8050
-#EXTINF:-1,陕西卫视HD
-http://36.136.38.87:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,陕西卫视HD
-http://113.25.252.226:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,陕西卫视HD
-http://120.198.86.186:9901/tsfile/live/1083_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,青海卫视
-http://120.238.84.45:9901/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,青海卫视
-http://n2.192372.xyz:8888/rtp/239.3.1.44:8184
-#EXTINF:-1,青海卫视
-http://e1.woc.iiiya.cn:18888/rtp/239.61.2.60:8354
-#EXTINF:-1,青海卫视
-http://family-ph.vividnian.com:8188/udp/233.50.201.65:5140
-#EXTINF:-1,青海卫视
-http://jyb7928.host:8066/udp/239.1.1.53:8053
-#EXTINF:-1,青海卫视
-http://line1.huase.ltd:8888/rtp/239.253.43.125:5146
-#EXTINF:-1,青海卫视
-http://home.pinkfloyd.cn:5000/rtp/238.1.78.102:6688
-#EXTINF:-1,青海卫视
-http://121.10.7.16:4000/udp/239.253.43.125:5146
-#EXTINF:-1,黑龙江卫视HD
-http://n2.192372.xyz:8888/rtp/239.3.1.133:8016
-#EXTINF:-1,黑龙江卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.201.42:5140
-#EXTINF:-1,黑龙江卫视HD
-http://family-ph.vividnian.com:8188/udp/233.50.200.189:5140
-#EXTINF:-1,黑龙江卫视HD
-http://jyb7928.host:8066/udp/239.1.1.37:8037
-#EXTINF:-1,黑龙江卫视HD
-http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8
-#EXTINF:-1,黑龙江卫视HD
-http://zjhuct.icu:8889/udp/233.50.200.189:5140
-#EXTINF:-1,黑龙江卫视HD
-http://58.56.162.102:4466/newlive/live/hls/27/live.m3u8
-#EXTINF:-1,黑龙江卫视HD
-http://121.10.7.16:4000/udp/239.77.0.93:5146
-#EXTINF:-1,黑龙江卫视HD
-http://120.40.39.246:352/newlive/live/hls/38/live.m3u8
-#EXTINF:-1,黑龙江卫视HD
-http://124.90.45.52:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
+# score=78.3 ip=dns4 grade=A ms=173 measured=1
+#EXTINF:-1 tvg-id="四川卫视HD" group-title="卫视",四川卫视HD
+http://jyb7928.host:8066/udp/239.1.1.29:8029
+# score=75.76 ip=dns4 grade=A ms=158 measured=1
+#EXTINF:-1 tvg-id="大湾区卫视" group-title="卫视",大湾区卫视
