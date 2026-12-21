@@ -1,300 +1,114 @@
 #EXTM3U
+# 混合模式cctv hybrid-webview:// 源（内嵌网页播放，非直连媒体流）
+# 来源: https://m3u8url.youming.cc.cd/  # 生成 2026-12-19 21:51
+# 共 18 条 / 18 频道（去重后 18 条）
+# 说明: 该协议由播放器内嵌 webview 打开网页，不做媒体级探测；有效性取决于央视网/央视频页面。
+
+# ----- CCTV1 (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV1" group-title="CCTV1",CCTV1
+#EXTINF:-1 tvg-id="CCTV1" group-title="混合模式cctv",CCTV1
 hybrid-webview://https://tv.cctv.com/live/cctv1/
+
+# ----- CCTV2 (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV1" group-title="CCTV1",CCTV1
-hybrid-webview://https://yangshipin.cn/tv/home
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV1" group-title="CCTV1",CCTV1
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001859
-# score=90.67 ip=v4 grade=A ms=66 measured=1
-#EXTINF:-1 tvg-id="CCTV1" group-title="CCTV1",CCTV1
-http://113.57.140.161:10081/newlive/live/hls/1/live.m3u8
-# score=79.57 ip=v4 grade=A ms=85 measured=1
-#EXTINF:-1 tvg-id="CCTV1" group-title="CCTV1",CCTV1
-http://14.127.213.91:4022/udp/239.77.0.86:5146
-# score=78.55 ip=dns4 grade=A ms=167 measured=1
-#EXTINF:-1 tvg-id="CCTV1" group-title="CCTV1",CCTV1
-http://n2.192372.xyz:8888/rtp/239.3.1.129:8008
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV2" group-title="CCTV2",CCTV2
+#EXTINF:-1 tvg-id="CCTV2" group-title="混合模式cctv",CCTV2
 hybrid-webview://https://tv.cctv.com/live/cctv2/
+
+# ----- CCTV3 (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV2" group-title="CCTV2",CCTV2
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001800
-# score=86.53 ip=v4 grade=A ms=214 measured=1
-#EXTINF:-1 tvg-id="CCTV2" group-title="CCTV2",CCTV2
-http://119.39.9.8:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
-# score=81.37 ip=dns4 grade=A ms=170 measured=1
-#EXTINF:-1 tvg-id="CCTV2" group-title="CCTV2",CCTV2
-https://play.kankanlive.com/live/1698234898628961.m3u8
-# score=80.22 ip=dns4 grade=A ms=137 measured=1
-#EXTINF:-1 tvg-id="CCTV2" group-title="CCTV2",CCTV2
-http://family-ph.vividnian.com:8188/udp/233.50.201.119:5140
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV3" group-title="CCTV3",CCTV3
+#EXTINF:-1 tvg-id="CCTV3" group-title="混合模式cctv",CCTV3
 hybrid-webview://https://tv.cctv.com/live/cctv3/
+
+# ----- CCTV-4 America (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV3" group-title="CCTV3",CCTV3
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001801
-# score=89.87 ip=v4 grade=A ms=221 measured=1
-#EXTINF:-1 tvg-id="CCTV3" group-title="CCTV3",CCTV3
-http://112.27.5.218:9901/tsfile/live/faacts/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-# score=81.84 ip=v4 grade=A ms=573 measured=1
-#EXTINF:-1 tvg-id="CCTV3" group-title="CCTV3",CCTV3
-http://119.39.9.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
-# score=80.24 ip=dns4 grade=A ms=136 measured=1
-#EXTINF:-1 tvg-id="CCTV3" group-title="CCTV3",CCTV3
-http://family-ph.vividnian.com:8188/udp/233.50.200.107:5140
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV-4 America" group-title="CCTV-4 America",CCTV-4 America
+#EXTINF:-1 tvg-id="CCTV-4 America" group-title="混合模式cctv",CCTV-4 America
 hybrid-webview://https://tv.cctv.com/live/cctv4/
+
+# ----- CCTV5 (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV-4 America" group-title="CCTV-4 America",CCTV-4 America
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001814
-# score=86.89 ip=v4 grade=A ms=88 measured=1
-#EXTINF:-1 tvg-id="CCTV-4 America" group-title="CCTV-4 America",CCTV-4 America
-http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0
-# score=77.89 ip=dns4 grade=A ms=198 measured=1
-#EXTINF:-1 tvg-id="CCTV-4 America" group-title="CCTV-4 America",CCTV-4 America
-http://n2.192372.xyz:8888/rtp/239.3.1.214:4220
-# score=77.69 ip=dns4 grade=A ms=196 measured=1
-#EXTINF:-1 tvg-id="CCTV-4 America" group-title="CCTV-4 America",CCTV-4 America
-http://bit.famcloud.top:9878/rtp/239.3.1.105:8092
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV5" group-title="CCTV5",CCTV5
+#EXTINF:-1 tvg-id="CCTV5" group-title="混合模式cctv",CCTV5
 hybrid-webview://https://tv.cctv.com/live/cctv5/
+
+# ----- CCTV5+ (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV5" group-title="CCTV5",CCTV5
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001818
-# score=80.15 ip=dns4 grade=A ms=140 measured=1
-#EXTINF:-1 tvg-id="CCTV5" group-title="CCTV5",CCTV5
-http://family-ph.vividnian.com:8188/udp/233.50.201.17:5140
-# score=79.56 ip=dns4 grade=A ms=165 measured=1
-#EXTINF:-1 tvg-id="CCTV5" group-title="CCTV5",CCTV5
-http://family-ph.vividnian.com:8188/udp/233.50.200.108:5140
-# score=77.11 ip=dns4 grade=A ms=127 measured=1
-#EXTINF:-1 tvg-id="CCTV5" group-title="CCTV5",CCTV5
-http://woc.iiiya.cn:18888/rtp/239.61.3.35:9728
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV5+" group-title="CCTV5+",CCTV5+
+#EXTINF:-1 tvg-id="CCTV5+" group-title="混合模式cctv",CCTV5+
 hybrid-webview://https://tv.cctv.com/live/cctv5plus/
+
+# ----- CCTV6 (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV5+" group-title="CCTV5+",CCTV5+
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001817
-# score=84.22 ip=v4 grade=A ms=115 measured=1
-#EXTINF:-1 tvg-id="CCTV5+" group-title="CCTV5+",CCTV5+
-http://120.198.84.146:9901/tsfile/live/1005_1.m3u8
-# score=80.99 ip=dns4 grade=A ms=116 measured=1
-#EXTINF:-1 tvg-id="CCTV5+" group-title="CCTV5+",CCTV5+
-http://z2m.eversouthhangzhou.com.cn:8188/rtp/233.50.201.220:5140
-# score=80.81 ip=dns4 grade=A ms=123 measured=1
-#EXTINF:-1 tvg-id="CCTV5+" group-title="CCTV5+",CCTV5+
-http://jellyfin.eversouthhangzhou.com.cn:8188/rtp/233.50.201.220:5140
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV6" group-title="CCTV6",CCTV6
+#EXTINF:-1 tvg-id="CCTV6" group-title="混合模式cctv",CCTV6
 hybrid-webview://https://tv.cctv.com/live/cctv6/
+
+# ----- CCTV7 (CAVS) (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV6" group-title="CCTV6",CCTV6
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600108442
-# score=93.56 ip=v4 grade=A ms=40 measured=1
-#EXTINF:-1 tvg-id="CCTV6" group-title="CCTV6",CCTV6
-http://120.198.86.186:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
-# score=92.47 ip=v4 grade=A ms=90 measured=1
-#EXTINF:-1 tvg-id="CCTV6" group-title="CCTV6",CCTV6
-http://120.238.84.45:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
-# score=84.15 ip=v4 grade=A ms=83 measured=1
-#EXTINF:-1 tvg-id="CCTV6" group-title="CCTV6",CCTV6
-http://113.200.114.168:20000/hls/6/index.m3u8
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV7 (CAVS)" group-title="CCTV7 (CAVS)",CCTV7 (CAVS)
+#EXTINF:-1 tvg-id="CCTV7 (CAVS)" group-title="混合模式cctv",CCTV7 (CAVS)
 hybrid-webview://https://tv.cctv.com/live/cctv7/
+
+# ----- CCTV8 (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV7 (CAVS)" group-title="CCTV7 (CAVS)",CCTV7 (CAVS)
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600004092
-# score=80.24 ip=dns4 grade=A ms=136 measured=1
-#EXTINF:-1 tvg-id="CCTV7 (CAVS)" group-title="CCTV7 (CAVS)",CCTV7 (CAVS)
-http://family-ph.vividnian.com:8188/udp/233.50.201.120:5140
-# score=79.25 ip=dns4 grade=A ms=179 measured=1
-#EXTINF:-1 tvg-id="CCTV7 (CAVS)" group-title="CCTV7 (CAVS)",CCTV7 (CAVS)
-http://family-ph.vividnian.com:8188/udp/233.50.200.24:5140
-# score=78.89 ip=dns4 grade=A ms=196 measured=1
-#EXTINF:-1 tvg-id="CCTV7 (CAVS)" group-title="CCTV7 (CAVS)",CCTV7 (CAVS)
-http://family-ph.vividnian.com:8188/udp/233.50.200.102:5140
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV8" group-title="CCTV8",CCTV8
+#EXTINF:-1 tvg-id="CCTV8" group-title="混合模式cctv",CCTV8
 hybrid-webview://https://tv.cctv.com/live/cctv8/
+
+# ----- CCTV9高清 (CAVS) (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV8" group-title="CCTV8",CCTV8
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001803
-# score=92.94 ip=v4 grade=A ms=74 measured=1
-#EXTINF:-1 tvg-id="CCTV8" group-title="CCTV8",CCTV8
-http://120.238.84.45:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
-# score=90.7 ip=v4 grade=A ms=65 measured=1
-#EXTINF:-1 tvg-id="CCTV8" group-title="CCTV8",CCTV8
-http://113.57.140.161:10081/newlive/live/hls/9/live.m3u8
-# score=77.89 ip=dns4 grade=A ms=198 measured=1
-#EXTINF:-1 tvg-id="CCTV8" group-title="CCTV8",CCTV8
-http://n2.192372.xyz:8888/rtp/239.3.1.175:8001
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV9高清 (CAVS)" group-title="CCTV9高清 (CAVS)",CCTV9高清 (CAVS)
+#EXTINF:-1 tvg-id="CCTV9高清 (CAVS)" group-title="混合模式cctv",CCTV9高清 (CAVS)
 hybrid-webview://https://tv.cctv.com/live/cctvjilu/
+
+# ----- CCTV10 (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV9高清 (CAVS)" group-title="CCTV9高清 (CAVS)",CCTV9高清 (CAVS)
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600004078
-# score=93.19 ip=v4 grade=A ms=66 measured=1
-#EXTINF:-1 tvg-id="CCTV9高清 (CAVS)" group-title="CCTV9高清 (CAVS)",CCTV9高清 (CAVS)
-http://120.238.84.45:9901/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
-# score=88.6 ip=v4 grade=A ms=141 measured=1
-#EXTINF:-1 tvg-id="CCTV9高清 (CAVS)" group-title="CCTV9高清 (CAVS)",CCTV9高清 (CAVS)
-http://113.57.140.161:10081/newlive/live/hls/10/live.m3u8
-# score=86.56 ip=dns4 grade=A ms=52 measured=1
-#EXTINF:-1 tvg-id="CCTV9高清 (CAVS)" group-title="CCTV9高清 (CAVS)",CCTV9高清 (CAVS)
-http://play.kankanlive.com/live/1698423397390920.m3u8
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV10" group-title="CCTV10",CCTV10
+#EXTINF:-1 tvg-id="CCTV10" group-title="混合模式cctv",CCTV10
 hybrid-webview://https://tv.cctv.com/live/cctv10/
+
+# ----- CCTV11 (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV10" group-title="CCTV10",CCTV10
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001805
-# score=98.39 ip=v4 grade=A ms=148 measured=1
-#EXTINF:-1 tvg-id="CCTV10" group-title="CCTV10",CCTV10
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226708/1.m3u8
-# score=92.93 ip=v4 grade=A ms=59 measured=1
-#EXTINF:-1 tvg-id="CCTV10" group-title="CCTV10",CCTV10
-http://120.198.86.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
-# score=89.67 ip=v4 grade=A ms=100 measured=1
-#EXTINF:-1 tvg-id="CCTV10" group-title="CCTV10",CCTV10
-http://113.57.140.161:10081/newlive/live/hls/11/live.m3u8
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV11" group-title="CCTV11",CCTV11
+#EXTINF:-1 tvg-id="CCTV11" group-title="混合模式cctv",CCTV11
 hybrid-webview://https://tv.cctv.com/live/cctv11/
+
+# ----- CCTV12 (CAVS) (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV11" group-title="CCTV11",CCTV11
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001806
-# score=93.59 ip=v4 grade=A ms=39 measured=1
-#EXTINF:-1 tvg-id="CCTV11" group-title="CCTV11",CCTV11
-http://120.198.86.186:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
-# score=89.53 ip=v4 grade=A ms=105 measured=1
-#EXTINF:-1 tvg-id="CCTV11" group-title="CCTV11",CCTV11
-http://113.57.140.161:10081/newlive/live/hls/12/live.m3u8
-# score=85.83 ip=v4 grade=A ms=127 measured=1
-#EXTINF:-1 tvg-id="CCTV11" group-title="CCTV11",CCTV11
-http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV12 (CAVS)" group-title="CCTV12 (CAVS)",CCTV12 (CAVS)
+#EXTINF:-1 tvg-id="CCTV12 (CAVS)" group-title="混合模式cctv",CCTV12 (CAVS)
 hybrid-webview://https://tv.cctv.com/live/cctv12/
+
+# ----- CCTV13 (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV12 (CAVS)" group-title="CCTV12 (CAVS)",CCTV12 (CAVS)
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001807
-# score=86.86 ip=v4 grade=A ms=89 measured=1
-#EXTINF:-1 tvg-id="CCTV12 (CAVS)" group-title="CCTV12 (CAVS)",CCTV12 (CAVS)
-http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
-# score=80.17 ip=dns4 grade=A ms=139 measured=1
-#EXTINF:-1 tvg-id="CCTV12 (CAVS)" group-title="CCTV12 (CAVS)",CCTV12 (CAVS)
-http://family-ph.vividnian.com:8188/udp/233.50.201.123:5140
-# score=79.9 ip=dns4 grade=A ms=150 measured=1
-#EXTINF:-1 tvg-id="CCTV12 (CAVS)" group-title="CCTV12 (CAVS)",CCTV12 (CAVS)
-http://family-ph.vividnian.com:8188/udp/233.50.201.12:5140
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV13" group-title="CCTV13",CCTV13
+#EXTINF:-1 tvg-id="CCTV13" group-title="混合模式cctv",CCTV13
 hybrid-webview://https://tv.cctv.com/live/cctv13/
+
+# ----- CCTV14 (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV13" group-title="CCTV13",CCTV13
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001811
-# score=92.61 ip=v4 grade=A ms=85 measured=1
-#EXTINF:-1 tvg-id="CCTV13" group-title="CCTV13",CCTV13
-http://120.238.84.45:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
-# score=89.75 ip=v4 grade=A ms=97 measured=1
-#EXTINF:-1 tvg-id="CCTV13" group-title="CCTV13",CCTV13
-http://113.57.140.161:10081/newlive/live/hls/14/live.m3u8
-# score=80.81 ip=v4 grade=A ms=92 measured=1
-#EXTINF:-1 tvg-id="CCTV13" group-title="CCTV13",CCTV13
-http://121.10.7.16:4000/udp/239.77.0.188:5146
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV14" group-title="CCTV14",CCTV14
+#EXTINF:-1 tvg-id="CCTV14" group-title="混合模式cctv",CCTV14
 hybrid-webview://https://tv.cctv.com/live/cctvchild/
+
+# ----- CCTV15 (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV14" group-title="CCTV14",CCTV14
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001809
-# score=92.94 ip=v4 grade=A ms=74 measured=1
-#EXTINF:-1 tvg-id="CCTV14" group-title="CCTV14",CCTV14
-http://120.238.84.45:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
-# score=79.6 ip=dns4 grade=A ms=163 measured=1
-#EXTINF:-1 tvg-id="CCTV14" group-title="CCTV14",CCTV14
-http://family-ph.vividnian.com:8188/udp/233.50.200.20:5140
-# score=79.58 ip=dns4 grade=A ms=164 measured=1
-#EXTINF:-1 tvg-id="CCTV14" group-title="CCTV14",CCTV14
-http://family-ph.vividnian.com:8188/udp/233.50.201.14:5140
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV15" group-title="CCTV15",CCTV15
+#EXTINF:-1 tvg-id="CCTV15" group-title="混合模式cctv",CCTV15
 hybrid-webview://https://tv.cctv.com/live/cctv15/
+
+# ----- CCTV16 (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV15" group-title="CCTV15",CCTV15
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001815
-# score=92.05 ip=v4 grade=A ms=105 measured=1
-#EXTINF:-1 tvg-id="CCTV15" group-title="CCTV15",CCTV15
-http://120.238.84.45:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
-# score=80.1 ip=dns4 grade=A ms=142 measured=1
-#EXTINF:-1 tvg-id="CCTV15" group-title="CCTV15",CCTV15
-http://family-ph.vividnian.com:8188/udp/233.50.201.15:5140
-# score=78.51 ip=dns4 grade=A ms=138 measured=1
-#EXTINF:-1 tvg-id="CCTV15" group-title="CCTV15",CCTV15
-http://zjhuct.icu:8889/udp/233.50.201.15:5140
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV16" group-title="CCTV16",CCTV16
+#EXTINF:-1 tvg-id="CCTV16" group-title="混合模式cctv",CCTV16
 hybrid-webview://https://tv.cctv.com/live/cctv16/
+
+# ----- CCTV17 (1) -----
 # score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV16" group-title="CCTV16",CCTV16
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600098637
-# score=97.69 ip=v4 grade=A ms=179 measured=1
-#EXTINF:-1 tvg-id="CCTV16" group-title="CCTV16",CCTV16
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226825/1.m3u8
-# score=80.1 ip=dns4 grade=A ms=142 measured=1
-#EXTINF:-1 tvg-id="CCTV16" group-title="CCTV16",CCTV16
-http://family-ph.vividnian.com:8188/udp/233.50.201.192:5140
-# score=79.74 ip=dns4 grade=A ms=157 measured=1
-#EXTINF:-1 tvg-id="CCTV16" group-title="CCTV16",CCTV16
-http://family-ph.vividnian.com:8188/udp/233.50.200.112:5140
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV17" group-title="CCTV17",CCTV17
+#EXTINF:-1 tvg-id="CCTV17" group-title="混合模式cctv",CCTV17
 hybrid-webview://https://tv.cctv.com/live/cctv17/
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV17" group-title="CCTV17",CCTV17
-hybrid-webview://https://yangshipin.cn/tv/home?pid=600001810
-# score=79.67 ip=dns4 grade=A ms=160 measured=1
-#EXTINF:-1 tvg-id="CCTV17" group-title="CCTV17",CCTV17
-http://family-ph.vividnian.com:8188/udp/233.50.201.35:5140
-# score=78.58 ip=dns4 grade=A ms=211 measured=1
-#EXTINF:-1 tvg-id="CCTV17" group-title="CCTV17",CCTV17
-http://family-ph.vividnian.com:8188/udp/233.50.200.113:5140
-# score=78.04 ip=v4 grade=A ms=274 measured=1
-#EXTINF:-1 tvg-id="CCTV17" group-title="CCTV17",CCTV17
-http://60.30.67.44:8834/udp/225.1.2.52:5002
-# score=91.42 ip=v4 grade=A ms=129 measured=1
-#EXTINF:-1 tvg-id="CHC动作电影" group-title="CHC动作电影",CHC动作电影
+
+#EXTINF:-1,CCTV9高清 (CAVS)
+http://play.kankanlive.com/live/1698423397390920.m3u8
+#EXTINF:-1,CCTV6
+http://120.238.84.45:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1,CCTV8
+http://120.238.84.45:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1,CCTV10
+http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226708/1.m3u8
+#EXTINF:-1,CCTV13
+http://120.238.84.45:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1,CCTV14
+http://120.238.84.45:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1,CCTV15
+http://120.238.84.45:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1,CCTV16
+http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226825/1.m3u8
+#EXTINF:-1,CHC动作电影
 http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
-# score=77.34 ip=dns4 grade=A ms=118 measured=1
-#EXTINF:-1 tvg-id="CHC动作电影" group-title="CHC动作电影",CHC动作电影
-http://woc.iiiya.cn:18888/rtp/239.61.3.16:9616
-# score=73.74 ip=dns4 grade=A ms=132 measured=1
-#EXTINF:-1 tvg-id="CHC动作电影" group-title="CHC动作电影",CHC动作电影
-http://e1.woc.iiiya.cn:18888/rtp/239.61.3.16:9616
-# score=77.75 ip=v4 grade=A ms=292 measured=1
-#EXTINF:-1 tvg-id="CHC家庭影院" group-title="CHC家庭影院",CHC家庭影院
-http://60.30.67.44:8834/udp/225.1.1.213:5002
-# score=77.39 ip=v4 grade=A ms=315 measured=1
-#EXTINF:-1 tvg-id="CHC影迷电影" group-title="CHC影迷电影",CHC影迷电影
-http://60.30.67.44:8834/rtp/225.1.1.214:5002
-# score=78.74 ip=v4 grade=A ms=234 measured=1
-#EXTINF:-1 tvg-id="三沙卫视" group-title="三沙卫视",三沙卫视
-http://60.30.67.44:8834/rtp/225.1.2.181:5002
-# score=78.31 ip=v4 grade=A ms=334 measured=1
-#EXTINF:-1 tvg-id="三沙卫视" group-title="三沙卫视",三沙卫视
-http://60.30.67.45:8834/rtp/225.1.2.181:5002
-# score=78.23 ip=dns4 grade=A ms=176 measured=1
-#EXTINF:-1 tvg-id="三沙卫视" group-title="三沙卫视",三沙卫视
-http://jyb7928.host:8066/udp/239.1.1.70:8070
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="东南卫视" group-title="东南卫视",东南卫视
