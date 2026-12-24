@@ -1,4 +1,132 @@
 #EXTM3U
+# 最新一批实测有效源（S）· 本轮深度新增 A/B 经播放级复测
+# 自检批次 2026-12-24T21:03:25 · 复测 20261224-210553 · 去噪候选 362 条（实复测 397 条）· 有效 23 条 / 18 频道
+# 频道内按 S 优先 + 吞吐降序；C 级仅本机出口不可达，不判源失效
+
+# ----- CCTV (2) -----
+# 实测=S 吞吐=376.9KB/s 时延=482ms 通道=env 流型=stream
+#EXTINF:-1 tvg-id="cctv" group-title="央视",CCTV
+http://iptv.ahhmzn.top:2025/rtp/238.1.79.61:4624
+# 实测=S 吞吐=342.4KB/s 时延=1169ms 通道=env 流型=stream
+#EXTINF:-1 tvg-id="cctv" group-title="央视",CCTV
+http://iptv.ahhmzn.top:2025/rtp/238.1.79.55:4576
+
+# ----- CCTV1 (2) -----
+# 实测=S 吞吐=3608.9KB/s 时延=245ms 通道=env 流型=hls
+#EXTINF:-1 tvg-id="cctv1" group-title="央视",CCTV1
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
+# 实测=S 吞吐=118.5KB/s 时延=401ms 通道=env 流型=stream
+#EXTINF:-1 tvg-id="cctv1" group-title="央视",CCTV1
+http://183.30.201.64:10002/udp/239.77.1.109:5146
+
+# ----- cctv5 (2) -----
+# 实测=S 吞吐=224.0KB/s 时延=459ms 通道=env 流型=hls
+#EXTINF:-1 tvg-id="cctv5" group-title="央视",cctv5
+http://110.241.188.152:808/hls/5/index.m3u8
+# 实测=S 吞吐=187.6KB/s 时延=487ms 通道=env 流型=hls
+#EXTINF:-1 tvg-id="cctv5" group-title="央视",CCTV5 
+http://61.138.99.166:10089/hls/16/index.m3u8
+
+# ----- 北京 (2) -----
+# 实测=S 吞吐=502.9KB/s 时延=182ms 通道=env 流型=hls
+#EXTINF:-1 tvg-id="北京" group-title="卫视",北京
+http://123.115.207.84:5001/proxy/beijing-tv-sn.m3u8
+# 实测=S 吞吐=124.4KB/s 时延=1003ms 通道=env 流型=stream
+#EXTINF:-1 tvg-id="北京" group-title="卫视",北京
+http://14.19.159.149:8100/udp/239.77.1.13:5146
+
+# ----- 山东卫视 (2) -----
+# 实测=S 吞吐=10034.9KB/s 时延=245ms 通道=env 流型=hls
+#EXTINF:-1 tvg-id="山东卫视" group-title="卫视",山东卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8
+# 实测=S 吞吐=677.2KB/s 时延=136ms 通道=env 流型=stream
+#EXTINF:-1 tvg-id="山东卫视" group-title="卫视",山东卫视
+http://14.19.159.149:8100/udp/239.77.1.142:5146
+
+# ----- Taiwan Indigenous TV (720p) (1) -----
+# 实测=S 吞吐=103.7KB/s 时延=2359ms 通道=env 流型=hls
+#EXTINF:-1 tvg-id="taiwanindigenoustv" group-title="港澳台",Taiwan Indigenous TV (720p)
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+
+# ----- 中视 (1) -----
+# 实测=S 吞吐=262.2KB/s 时延=968ms 通道=env 流型=stream
+#EXTINF:-1 tvg-id="中视" group-title="港澳台",中视
+http://111.167.224.156:4022/udp/225.1.2.85:5002
+
+# ----- 兵团卫视 (1) -----
+# 实测=S 吞吐=7764.6KB/s 时延=167ms 通道=env 流型=hls
+#EXTINF:-1 tvg-id="兵团卫视" group-title="卫视",兵团卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8
+
+# ----- 天津 (1) -----
+# 实测=S 吞吐=8941.3KB/s 时延=360ms 通道=env 流型=hls
+#EXTINF:-1 tvg-id="天津" group-title="卫视",天津
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
+
+# ----- 安徽影视 (1) -----
+# 实测=S 吞吐=3824.2KB/s 时延=1883ms 通道=env 流型=hls
+#EXTINF:-1 tvg-id="安徽影视" group-title="卫视",安徽影视
+http://112.27.5.218:9901/tsfile/live/1009_1.m3u8?key=txiptv
+
+# ----- 梅州1 (1) -----
+# 实测=S 吞吐=461.2KB/s 时延=1051ms 通道=env 流型=hls
+#EXTINF:-1 tvg-id="梅州1" group-title="地方及其他",梅州1
+http://120.198.95.220:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&down=1
+
+# ----- 江苏卫视 (1) -----
+# 实测=S 吞吐=3854.0KB/s 时延=68ms 通道=env 流型=hls
+#EXTINF:-1 tvg-id="江苏卫视" group-title="卫视",江苏卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
+
+# ----- 河南卫视 (1) -----
+# 实测=S 吞吐=1098.5KB/s 时延=200ms 通道=env 流型=hls
+#EXTINF:-1 tvg-id="河南卫视" group-title="卫视",河南卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
+
+# ----- 海南卫视 (1) -----
+# 实测=S 吞吐=2614.0KB/s 时延=360ms 通道=env 流型=hls
+#EXTINF:-1 tvg-id="海南卫视" group-title="卫视",海南卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
+
+# ----- 湖南卫视 (1) -----
+# 实测=S 吞吐=1599.1KB/s 时延=144ms 通道=env 流型=hls
+#EXTINF:-1 tvg-id="湖南卫视" group-title="卫视",湖南卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
+
+# ----- 珠江 (1) -----
+# 实测=S 吞吐=145.1KB/s 时延=274ms 通道=env 流型=stream
+#EXTINF:-1 tvg-id="珠江" group-title="地方及其他",珠江
+http://14.19.159.149:8100/udp/239.77.1.94:5146
+
+# ----- 风云剧场 (1) -----
+# 实测=S 吞吐=313.8KB/s 时延=507ms 通道=env 流型=hls
+#EXTINF:-1 tvg-id="风云剧场" group-title="专业频道",风云剧场
+http://49.234.31.101:7033/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0
+
+# ----- 黑龙江卫视 (1) -----
+# 实测=S 吞吐=1523.2KB/s 时延=168ms 通道=env 流型=hls
+#EXTINF:-1 tvg-id="黑龙江卫视" group-title="卫视",黑龙江卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
+
+#EXTINF:-1,CCTV9高清 (CAVS)
+http://play.kankanlive.com/live/1698423397390920.m3u8
+#EXTINF:-1,CCTV6
+http://120.238.84.45:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1,CCTV8
+http://120.238.84.45:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1,CCTV10
+http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226708/1.m3u8
+#EXTINF:-1,CCTV13
+http://120.238.84.45:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1,CCTV14
+http://120.238.84.45:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1,CCTV15
+http://120.238.84.45:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1,CCTV16
+http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226825/1.m3u8
+#EXTINF:-1,CHC动作电影
+http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
+
 # 混合模式cctv hybrid-webview:// 源（内嵌网页播放，非直连媒体流）
 # 来源: https://m3u8url.youming.cc.cd/  # 生成 2026-12-19 21:51
 # 共 18 条 / 18 频道（去重后 18 条）
@@ -94,21 +222,3 @@ hybrid-webview://https://tv.cctv.com/live/cctv16/
 #EXTINF:-1 tvg-id="CCTV17" group-title="混合模式cctv",CCTV17
 hybrid-webview://https://tv.cctv.com/live/cctv17/
 
-#EXTINF:-1,CCTV9高清 (CAVS)
-http://play.kankanlive.com/live/1698423397390920.m3u8
-#EXTINF:-1,CCTV6
-http://120.238.84.45:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV8
-http://120.238.84.45:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV10
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226708/1.m3u8
-#EXTINF:-1,CCTV13
-http://120.238.84.45:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV14
-http://120.238.84.45:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV15
-http://120.238.84.45:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,CCTV16
-http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226825/1.m3u8
-#EXTINF:-1,CHC动作电影
-http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
