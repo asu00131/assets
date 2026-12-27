@@ -1,4 +1,104 @@
 #EXTM3U
+# 混合模式cctv hybrid-webview:// 源（内嵌网页播放，非直连媒体流）
+# 来源: https://m3u8url.youming.cc.cd/  # 生成 2026-12-19 21:51
+# 共 18 条 / 18 频道（去重后 18 条）
+# 说明: 该协议由播放器内嵌 webview 打开网页，不做媒体级探测；有效性取决于央视网/央视频页面。
+
+# ----- CCTV1 (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV1" group-title="混合模式cctv",CCTV1
+hybrid-webview://https://tv.cctv.com/live/cctv1/
+
+# ----- CCTV2 (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV2" group-title="混合模式cctv",CCTV2
+hybrid-webview://https://tv.cctv.com/live/cctv2/
+
+# ----- CCTV3 (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV3" group-title="混合模式cctv",CCTV3
+hybrid-webview://https://tv.cctv.com/live/cctv3/
+
+# ----- CCTV-4 America (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV-4 America" group-title="混合模式cctv",CCTV-4 America
+hybrid-webview://https://tv.cctv.com/live/cctv4/
+
+# ----- CCTV5 (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV5" group-title="混合模式cctv",CCTV5
+hybrid-webview://https://tv.cctv.com/live/cctv5/
+
+# ----- CCTV5+ (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV5+" group-title="混合模式cctv",CCTV5+
+hybrid-webview://https://tv.cctv.com/live/cctv5plus/
+
+# ----- CCTV6 (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV6" group-title="混合模式cctv",CCTV6
+hybrid-webview://https://tv.cctv.com/live/cctv6/
+
+# ----- CCTV7 (CAVS) (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV7 (CAVS)" group-title="混合模式cctv",CCTV7 (CAVS)
+hybrid-webview://https://tv.cctv.com/live/cctv7/
+
+# ----- CCTV8 (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV8" group-title="混合模式cctv",CCTV8
+hybrid-webview://https://tv.cctv.com/live/cctv8/
+
+# ----- CCTV9高清 (CAVS) (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV9高清 (CAVS)" group-title="混合模式cctv",CCTV9高清 (CAVS)
+hybrid-webview://https://tv.cctv.com/live/cctvjilu/
+
+# ----- CCTV10 (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV10" group-title="混合模式cctv",CCTV10
+hybrid-webview://https://tv.cctv.com/live/cctv10/
+
+# ----- CCTV11 (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV11" group-title="混合模式cctv",CCTV11
+hybrid-webview://https://tv.cctv.com/live/cctv11/
+
+# ----- CCTV12 (CAVS) (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV12 (CAVS)" group-title="混合模式cctv",CCTV12 (CAVS)
+hybrid-webview://https://tv.cctv.com/live/cctv12/
+
+# ----- CCTV13 (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV13" group-title="混合模式cctv",CCTV13
+hybrid-webview://https://tv.cctv.com/live/cctv13/
+
+# ----- CCTV14 (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV14" group-title="混合模式cctv",CCTV14
+hybrid-webview://https://tv.cctv.com/live/cctvchild/
+
+# ----- CCTV15 (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV15" group-title="混合模式cctv",CCTV15
+hybrid-webview://https://tv.cctv.com/live/cctv15/
+
+# ----- CCTV16 (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV16" group-title="混合模式cctv",CCTV16
+hybrid-webview://https://tv.cctv.com/live/cctv16/
+
+# ----- CCTV17 (1) -----
+# score=15 ip=web grade=— ms=0 measured=0
+#EXTINF:-1 tvg-id="CCTV17" group-title="混合模式cctv",CCTV17
+hybrid-webview://https://tv.cctv.com/live/cctv17/
+
+#EXTINF:-1,东方卫视4K
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+#EXTINF:-1,常熟民生
+http://3gvod.zjgonline.com.cn:1935/live/_definst_/shehuishenghuo_app/chunklist.m3u8
+
 # 最新一批实测有效源（S）· 本轮深度新增 A/B 经播放级复测
 # 自检批次 2026-12-24T21:03:25 · 复测 20261224-210553 · 去噪候选 362 条（实复测 397 条）· 有效 23 条 / 18 频道
 # 频道内按 S 优先 + 吞吐降序；C 级仅本机出口不可达，不判源失效
@@ -127,98 +227,6 @@ http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226825/1.m3u8
 #EXTINF:-1,CHC动作电影
 http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
 
-# 混合模式cctv hybrid-webview:// 源（内嵌网页播放，非直连媒体流）
-# 来源: https://m3u8url.youming.cc.cd/  # 生成 2026-12-19 21:51
-# 共 18 条 / 18 频道（去重后 18 条）
-# 说明: 该协议由播放器内嵌 webview 打开网页，不做媒体级探测；有效性取决于央视网/央视频页面。
 
-# ----- CCTV1 (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV1" group-title="混合模式cctv",CCTV1
-hybrid-webview://https://tv.cctv.com/live/cctv1/
 
-# ----- CCTV2 (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV2" group-title="混合模式cctv",CCTV2
-hybrid-webview://https://tv.cctv.com/live/cctv2/
-
-# ----- CCTV3 (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV3" group-title="混合模式cctv",CCTV3
-hybrid-webview://https://tv.cctv.com/live/cctv3/
-
-# ----- CCTV-4 America (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV-4 America" group-title="混合模式cctv",CCTV-4 America
-hybrid-webview://https://tv.cctv.com/live/cctv4/
-
-# ----- CCTV5 (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV5" group-title="混合模式cctv",CCTV5
-hybrid-webview://https://tv.cctv.com/live/cctv5/
-
-# ----- CCTV5+ (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV5+" group-title="混合模式cctv",CCTV5+
-hybrid-webview://https://tv.cctv.com/live/cctv5plus/
-
-# ----- CCTV6 (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV6" group-title="混合模式cctv",CCTV6
-hybrid-webview://https://tv.cctv.com/live/cctv6/
-
-# ----- CCTV7 (CAVS) (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV7 (CAVS)" group-title="混合模式cctv",CCTV7 (CAVS)
-hybrid-webview://https://tv.cctv.com/live/cctv7/
-
-# ----- CCTV8 (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV8" group-title="混合模式cctv",CCTV8
-hybrid-webview://https://tv.cctv.com/live/cctv8/
-
-# ----- CCTV9高清 (CAVS) (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV9高清 (CAVS)" group-title="混合模式cctv",CCTV9高清 (CAVS)
-hybrid-webview://https://tv.cctv.com/live/cctvjilu/
-
-# ----- CCTV10 (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV10" group-title="混合模式cctv",CCTV10
-hybrid-webview://https://tv.cctv.com/live/cctv10/
-
-# ----- CCTV11 (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV11" group-title="混合模式cctv",CCTV11
-hybrid-webview://https://tv.cctv.com/live/cctv11/
-
-# ----- CCTV12 (CAVS) (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV12 (CAVS)" group-title="混合模式cctv",CCTV12 (CAVS)
-hybrid-webview://https://tv.cctv.com/live/cctv12/
-
-# ----- CCTV13 (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV13" group-title="混合模式cctv",CCTV13
-hybrid-webview://https://tv.cctv.com/live/cctv13/
-
-# ----- CCTV14 (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV14" group-title="混合模式cctv",CCTV14
-hybrid-webview://https://tv.cctv.com/live/cctvchild/
-
-# ----- CCTV15 (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV15" group-title="混合模式cctv",CCTV15
-hybrid-webview://https://tv.cctv.com/live/cctv15/
-
-# ----- CCTV16 (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV16" group-title="混合模式cctv",CCTV16
-hybrid-webview://https://tv.cctv.com/live/cctv16/
-
-# ----- CCTV17 (1) -----
-# score=15 ip=web grade=— ms=0 measured=0
-#EXTINF:-1 tvg-id="CCTV17" group-title="混合模式cctv",CCTV17
-hybrid-webview://https://tv.cctv.com/live/cctv17/
 
